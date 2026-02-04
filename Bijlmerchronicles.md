@@ -1,3 +1,5 @@
+_Team: Anouk & Ellen_
+
 ## Standup 04/02
 
 ### Anouk
