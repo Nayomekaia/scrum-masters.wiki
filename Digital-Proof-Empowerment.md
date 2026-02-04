@@ -14,7 +14,8 @@ Dit team heeft een nieuw project en hoeven dus geen rekening te houden met voorg
 **Gedaan**: inpsiratie voor design 
 **Te doen**: verder werken aan het design en voorbereiden voor de briefing
 
-**vragen & problemen **
+**vragen & problemen**
+
 tot nu toe geen vragen en problemen alia heeft nog niet gewerkt met sveltekit maar zegt dat dit gaat lukken 
 
 
