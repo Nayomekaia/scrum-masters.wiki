@@ -1,6 +1,7 @@
 _Team: Rick, Miel & Maksim_
 
-#Standup 04/02
+##Standup 04/02
+
 Het team heeft aan de workshop gewerkt zo hebben ze samen een teamcanvas gemaakt, team afspraken gemaakt en dit vastgelegd in een contributing file. ze hebben de handover file gelezen en samengevat. Ook zijn ze begonnen van testen van de oude website.
 
 ### Rick
