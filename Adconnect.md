@@ -1,6 +1,7 @@
 _Team: Nadia & Wesley_
 
-## Standup 1 
+## Standup 04/02
+
 
 
 
