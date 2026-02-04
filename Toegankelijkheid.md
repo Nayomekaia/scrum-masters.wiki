@@ -21,7 +21,7 @@ Het team heeft aan de workshop gewerkt zo hebben ze samen een teamcanvas gemaakt
 **Gedaan**: Screen reader & tab test 
 **Te doen**: Debuggen van kleine problemen binnen het project 
 
-### Vragen & Problemen
+**Vragen & Problemen**
 
 **Vragen**
 - Er is een 2de reposentory hoort die bij ons project of niet ?
