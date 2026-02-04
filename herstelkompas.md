@@ -1,5 +1,7 @@
 _Team: elias & luuk_
 
+## Standup 04/02
+
 team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept in het project en wat de voorgaande project leden gedaan hebben. 
 
 ### luuk 
