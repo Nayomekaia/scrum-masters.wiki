@@ -19,3 +19,6 @@ Team: Iris & Melisa
 **Vragen:** Wat zijn epics? 
 
 **Problemen:** Nog geen begrip op verschil tussen epics en user stories. 
+
+
+## Briefing 05/02
