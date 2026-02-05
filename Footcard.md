@@ -20,4 +20,22 @@ _Team: Yamen & Chrezan_
 
 **Problemen:** Dezelfde problemen als bij Yamen.
 
-## Afwezig 05/02
+
+## Standup 05/02
+
+### Yamen
+**Gedaan:** projectboard opschonen en gekeken naar issues 
+
+**Te doen:** planning maken en planning poker
+
+**Vragen:** geen
+**Problemen:** geen
+
+### Chrezan
+**Gedaan:** definition of done geschreven onderzoek naar sveltekit 
+
+**Te doen:**  planning maken en mischien al proberen te coderen oude issues op te pakken 
+
+**Vragen:** geen
+
+**Problemen:** geen contact gegevens 
