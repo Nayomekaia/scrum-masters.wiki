@@ -21,4 +21,23 @@ Team: Iris & Melisa
 **Problemen:** Nog geen begrip op verschil tussen epics en user stories. 
 
 
-## Briefing 05/02
+## ## standup 05/02
+
+vorige keer:
+
+aan epics gewerkt, bestaande issues aan nieuwe epics koppelen
+contrubiting bijgewerkt met dod en dor
+begin gemaakt aan sprintdoel bepalen
+vragen opgesteld voor client
+
+vandaag:
+
+user stories schrijven
+open pull request van vorig groepje analyseren
+ontmoeting met client
+sprintdoel afronden
+pull requests afronden
+
+obstakels / hulp nodig:
+
+geen / nee
