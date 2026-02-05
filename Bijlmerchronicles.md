@@ -23,10 +23,31 @@ _Team: Anouk & Ellen_
 **Problemen:** Een aantal pagina’s worden lokaal ingeladen in plaats van dynamisch. Geen ervaring met SvelteKit maar wel frameworks.
  
 
+## Standup 05/02
+
+### Anouk
+
+**Gedaan:** sprintplanning en issue doorgelezen heropend en herscheven epics en userstories gemaakt
+
+**Te doen:** alles opdelen in kleinere taken en taken verdeling maken 
+
+**Vragen:**: geen 
+
+**Problemen:** geen contactgegevens geen datum
 
 
+### Ellen
 
+**Gedaan:** de sprintplanning en onderzoek over sveltekit
 
+**Te doen:** veder onderzoek en toegang naar het database
+
+**Vragen:**  geen
+
+**Problemen:** geen
+ 
+
+ze hebben een helder beeld gekregen van epics en userstories
 
 
 
