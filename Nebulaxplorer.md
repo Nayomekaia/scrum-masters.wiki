@@ -21,7 +21,7 @@ Team: Iris & Melisa
 **Problemen:** Nog geen begrip op verschil tussen epics en user stories. 
 
 
-## ## standup 05/02
+## standup 05/02
 
 vorige keer:
 
