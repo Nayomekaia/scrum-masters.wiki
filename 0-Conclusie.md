@@ -11,3 +11,14 @@ Deze onderwerpen zijn bij meerdere teams aan bod gekomen waarvan wij denken dat 
 **Presentatie**
 
 We hebben de 4 bovenstaande vragen/problemen gezamenlijk doorgenomen met de groep. We hebben het verschil tussen user stories en epic besproken en uitgelegd en gecheckt of iedereen het begrijpt. Ook hebben we via het opsteken van handen laten zien dat 2 teams al de briefing hebben gepland en de rest nog niet. Joost gaat achter de contact gegevens aan en raad de teams aan de focus te leggen op het opzetten van het project en de werkwijze. Het aanpassen van de database komt later nog aan bod, na de briefing met de klanten. Alle non-FDNDers hebben nog geen ervaring met SvelteKit. We hebben een student als voorbeeld genomen die al begonnen is met de SvelteKit tutorials, vooral het deze week nog opstarten is en dat dit ook interesant is om alvast aan te beginnen. Joost voegde toe dat hij ook een workshop hiervoor klaar heeft staan maar dat die deze vrijdag gaat delen en vooraf onderzoek inderdaad al handig kan zijn.
+
+
+## Conclusie 05/02 
+Deze onderwerpen zijn bij meerdere teams aan bod gekomen waarvan wij denken dat deze aangepakt moeten worden voor meer duidelijkheid in de teams. 
+
+**Vragen/problemen**
+2. De meeste hebben nog geen briefing gehad en geen contact opgezogd
+4. Alle non-FDNDers nog geen ervaring met Sveltekit en bezig met het leren van sveltekit
+
+
+
