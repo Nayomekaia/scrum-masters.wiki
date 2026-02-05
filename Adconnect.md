@@ -24,7 +24,7 @@ _Team: Nadia & Wesley_
 **Problemen:** Heeft een error bij het script omdat de svelte config niet wordt gevonden. 
 
 
-## Standup 04/03
+## Standup 05/02
 
 ### Wesley
 
