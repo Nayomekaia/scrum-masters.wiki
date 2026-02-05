@@ -18,4 +18,27 @@ Dit team heeft een nieuw project en hoeven dus geen rekening te houden met voorg
 
 tot nu toe geen vragen en problemen alia heeft nog niet gewerkt met sveltekit maar zegt dat dit gaat lukken 
 
+## Standup 05/02 
+
+
+### Ravi
+
+**Gedaan**: begonnen met coderen we hadden img en componenten ontvangen daar ben ik verder mee gegaan.
+ 
+**Te doen**: weer componenten coderen, voorbereiden voor de briefing
+
+### Alia
+
+**Gedaan**: ben gefocused op design begrijpen wat de opdracht is en wat de design is dus een soort breakdown gemaakt wat wij zouden kunnen doen en hoe wij dit kunnen verbeteren in de stijl ik heb me verdiept in de kleuren. dus voorbereiden op de briefing en breakdown van de website en specifieke vragen te stellen tijdens de briefing
+
+**Te doen**:  nog meer voorbereiden op briefing en onderzoek doen over sveltekit en beetje expirimenteren
+
+**vragen & problemen**
+vragen vooral over de opdracht omdat ze de briefing hebben gehad?
+alia problemen komen wanneer met met sveltekit moest beginnen
+
+
+
+
+
 
