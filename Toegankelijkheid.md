@@ -33,7 +33,7 @@ Problemen
 - contactgegevens krijgen van de opdrachtgever
 
 
-NEW
+## Standup 05/02
 
 ### Rick
 
