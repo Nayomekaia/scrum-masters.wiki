@@ -22,6 +22,22 @@ team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept 
 
 **Problemen**: geen briefing en contact informatie
 
+## Standup 05/02
+
+team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept in het project en wat de voorgaande project leden gedaan hebben. 
+
+
+### elias 
+**Gedaan**: epics en userstories en planning maken want het werd helder wanneer we praten tegen joost design moet gemaakt worden en connect met teams chat en sveltekit leren 
+
+**Te doen**: meer leren over sveltekit
+
+**Vragen**: geen vragen 
+
+**Problemen**: sveltekit en luuk niet aanwezig doordat hij ziek is maar communicaties gaat goed
+
+
+
 
 
 
