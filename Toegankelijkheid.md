@@ -32,3 +32,19 @@ Problemen
 - database structuur en mogelijkheden 
 - contactgegevens krijgen van de opdrachtgever
 
+
+NEW
+
+### Rick
+
+**Gedaan**: probleem van kleuren opgelost, epics en user stories gemaakt en uitgezocht. beschrijving aan toegevoegd, planning pokeren, Sprint doel om te kijken hoeveel wij aankunnen.
+
+**Te doen**: Gaat aan de slag emt eigen project, static HTML naar dynamisch omzetten. 
+
+**Problemen** Geen problemen. Nog geen contact gegevens van
+
+**Vragen** 
+
+
+
+
