@@ -19,3 +19,5 @@ _Team: Yamen & Chrezan_
 **Vragen:** Nog geen vragen.
 
 **Problemen:** Dezelfde problemen als bij Yamen.
+
+## Afwezig 05/02
