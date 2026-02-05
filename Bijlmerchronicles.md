@@ -2,6 +2,8 @@ _Team: Anouk & Ellen_
 
 ## Standup 04/02
 
+dit team heeft nog niet echt grip op epics en userstories
+
 ### Anouk
 
 **Gedaan:** we hebben de workshop gevolgd en dat ging wel goed, alleen zijn we er wel 4 uur mee bezig geweest. 
@@ -25,6 +27,8 @@ _Team: Anouk & Ellen_
 
 ## Standup 05/02
 
+dit team heeft door gisteer helder beeld gekregen van epics en userstories en zijn hiermee verder gegaan in de sprintplanning 
+
 ### Anouk
 
 **Gedaan:** sprintplanning en issue doorgelezen heropend en herscheven epics en userstories gemaakt
@@ -45,9 +49,6 @@ _Team: Anouk & Ellen_
 **Vragen:**  geen
 
 **Problemen:** geen
- 
-
-ze hebben een helder beeld gekregen van epics en userstories
 
 
 
