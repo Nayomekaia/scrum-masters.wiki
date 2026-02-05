@@ -47,4 +47,27 @@ NEW
 
 
 
+### Rick
+
+**Gedaan**: Meegeholpen aan de sprintplanning. kleuren systeem toegevoegd, creeerd andere kleuren zonder hsl te gebruiken. 
+
+**Te doen**: Verder aa de kleuren maken.
+
+**Problemen** Nog geen contact gegevens van de opdrachtgever.
+
+**Vragen** 
+
+
+### Maksim
+
+**Gedaan**: Meegeholpen aan de sprintplanning. Onderzoek gedaan naar SvelteKit. 
+
+**Te doen**: SvelteKit migreren, de versie is verouderd dus kijken naar welke stappen moeten gedaan worden omzetten. 
+
+**Problemen** Betwijfeld of er genoeg werk te doen is voor de komende 2 sprints. 
+
+**Vragen** 
+
+
+
 
