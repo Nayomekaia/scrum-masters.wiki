@@ -24,6 +24,38 @@ _Team: Nadia & Wesley_
 **Problemen:** Heeft een error bij het script omdat de svelte config niet wordt gevonden. 
 
 
+## Standup 04/03
 
+### Wesley
+
+**Gedaan:** Onderzoek gedaan naar SvelteKit en Directsus. Issue opgepakt met images maar kon niet verder vanwege geen toegang tot de database. 
+
+**Te doen:** Vandaag nog na bespreken over de user stories. 
+
+**Vragen:** 
+
+**Problemen:** Nog geen access tot de database. 
+
+
+### Nadia 
+
+**Gedaan:** De workshop uitgevoerd, epics gemaakt, alles in de juiste mappen gezet voor componenten. 
+
+**Te doen:** Mail sturen naar de klant voor afspraak plannen en verder issues doornemen. 
+
+**Vragen:** 
+
+**Problemen:**
+
+
+### Alex
+
+**Gedaan:** Kennis maken met project, inlezen over SvelteKit, gelezen over de REPO en SvelteKit. Redelijk bergip, maar nog niet duidelijk naar de verwachtingen. 
+
+**Te doen:** Naar de code kijken, onderzoeken hoe het project in elkaar zetten, zo snel mogelijk contact krijgen met de opdrachtgever voor een beter beeld van de doelgroep. 
+
+**Vragen:** Hoe ga ik al mijn design patterns toepassen in SvelteKit?
+
+**Problemen:** Nog geen briefing gepland dus geen helder beeld van de doelgroep. 
 
 
