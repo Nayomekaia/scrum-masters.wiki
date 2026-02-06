@@ -52,10 +52,7 @@ dit team heeft door gisteer helder beeld gekregen van epics en userstories en zi
 
 
 
-
-
-
-Standup 05/02
+## Standup 06/02
 
 ### Anouk
 
