@@ -41,4 +41,22 @@ alia problemen komen wanneer met met sveltekit moest beginnen
 
 
 
+## Standup 06/02 
+
+### Ravi
+
+**Gedaan**: BRiefing, debriefing gemaakt, design gecheckt, epics gemaakt, meer gedesigned, basic stylesheet, little bit of coding (components)
+ 
+**Te doen**: Starting with styleguid on colors, 
+
+**vragen & problemen**: 
+
+### Alia
+
+**Gedaan**: Hetzelfde 
+
+**Te doen**: Submit form, maybe some Sveltekit practice  
+
+**vragen & problemen**:
+
 
