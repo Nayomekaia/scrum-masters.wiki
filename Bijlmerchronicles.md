@@ -52,3 +52,30 @@ dit team heeft door gisteer helder beeld gekregen van epics en userstories en zi
 
 
 
+
+
+
+Standup 05/02
+
+### Anouk
+
+Gedaan: Issues uit de user stories gemaakt, coding standaarden gekeken, CE parttime
+
+Te doen: Wachten op de opdrachtgever, project in richting, 
+
+Vragen: Wanneer duidelijk over mentoren, wachten op Justus. 
+
+Problemen: 
+
+### Ellen
+
+Gedaan: Issues uit de user stories gemaakt, coding standaarden gekeken, CE parttime
+
+Te doen: Verder met Pibler. Checks runt op pull request 
+
+Vragen: 
+
+Problemen: 
+
+
+
