@@ -59,3 +59,30 @@ _Team: Nadia & Wesley_
 **Problemen:** Nog geen briefing gepland dus geen helder beeld van de doelgroep. 
 
 
+## Standup 06/02
+
+### Wesley
+
+Afwezig vanwege sollicitatie
+
+
+### Nadia 
+
+**Gedaan:** Issues bijwerken, verschillende pull requests, reviewed, datum gepland gepland voor de briefing, maandag 
+
+**Te doen:** Mailtjes van opdrachtgever user stories, code en design
+
+**Vragen:** Lastig user stories maken vanwege geen briefing
+
+**Problemen:** 
+
+
+### Alex
+
+**Gedaan:** CICD partline opgezet, issues openstonden afgewerkt, gemerged naar nain
+
+**Te doen:** Gesprek met ADSD, opheldering. Weinig backend, veel frontend. 
+
+**Vragen:** Rubics zorgen over
+
+**Problemen:** 
