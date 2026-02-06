@@ -70,4 +70,38 @@ Problemen
 
 
 
+## Standup 06/02
+
+### Rick
+
+**Gedaan**: eigen project ingericht. Component library, prioriteiten gesteld, data model
+
+**Te doen**: Header refactoren, nieuw design 
+
+**Problemen**
+
+**Vragen** Review op datamodel
+
+
+
+### Maxime
+
+**Gedaan**: Project overgezet naar nieuwe svelte versie, code vernieuwen
+
+**Te doen**: code vernieuwen
+
+**Problemen** 
+
+**Vragen** 
+
+
+### Miel
+
+**Gedaan**: CSS color system toegepast, die is werkend, getest op containers, verwerkt in code. Gekeken naar design elementen die zijn opgeleverd, met styleguide. 
+
+**Te doen**: Verder aan de styleguide en dovumente doornemen voor de eisen, color system toepassen 
+
+**Problemen** Meer duidelijkheid over de sprint review. 
+
+**Vragen** 
 
