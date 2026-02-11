@@ -60,3 +60,23 @@ alia problemen komen wanneer met met sveltekit moest beginnen
 **vragen & problemen**:
 
 
+
+## Standup 11/02 
+
+### Ravi
+
+**Gedaan**: 
+ 
+**Te doen**: 
+
+**vragen & problemen**: 
+
+### Alia
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**vragen & problemen**:
+
+
