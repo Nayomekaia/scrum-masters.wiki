@@ -41,3 +41,25 @@ pull requests afronden
 obstakels / hulp nodig:
 
 geen / nee
+
+## Standup 11/02
+
+we hebben projectboard bekeken en ook zij hebben userstory in de titel. status klopt ze hebben niet overal labels. consistency in naamgeving. ook overal description en template gemaakt tip: maak een eigen template en die kan je implementeren in je eigen project dan hoef je niet de hele tijd te copy pasten 
+
+### Iris
+**Gedaan:** footer design gemaakt en laten zien en opdrachtgever had 1 uitgekozen design gemaakt voor nieuws sectie. 
+
+**Te doen:** bezig met nieuws items en vandaag daar verder mee
+
+**Vragen:** geen
+
+**Problemen:** geen
+
+### Melisa
+**Gedaan:** document van opdrachtgever geanalyseert kijken en werken aan pillers
+
+**Te doen:** verder met pillers
+
+**Vragen:** geen
+
+**Problemen:** geen
