@@ -42,21 +42,25 @@ _Team: Yamen & Chrezan_
 
 ## Standup 11/02
 
-### Yamen
-**Gedaan:** 
+projectboard opschonen alles in de juiste tabellen dus in progress waar je mee bezig bent. titels van issues toevoegen nu staat er allen [DOCUMENTATION]: hier moeten titles wat voor documentation. veel dingen in progress en dat is best veel 
 
-**Te doen:** 
+### Yamen
+**Gedaan:** briefing gehad gister en dus debriefing geschreven, debuggen van website want dat waren er veel eerste versie van design gemaakt
+
+**Te doen:** vandaag debriefing afschrijven en opsturen
 
 **Vragen:** geen
 
 **Problemen:** geen
 
 ### Chrezan
-**Gedaan:** 
+**Gedaan:** hetzelde als yamen 
 
-**Te doen:** 
+**Te doen:** vandaag ook verder met debriefing en opsturen 
  
-**Vragen:** 
+**Vragen:** nee
 
-**Problemen:** 
+**Problemen:** nee
+
+
 
