@@ -34,7 +34,26 @@ team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept 
 **Problemen**: sveltekit en luuk niet aanwezig doordat hij ziek is maar communicaties gaat goed
 
 
+## Standup 11/02
 
+### luuk 
+**Gedaan**: briefing gemaakt 
+
+**Te doen**: briefing afmaken vragen toevoegen en daarna kleine taken oppakken verder werken 
+
+**Vragen**: nee
+
+**Problemen**: projectboard is heel erg rommelig  dus een nieuw view voor @current 
+
+
+###  elias
+**Gedaan**: meer onderzoek sveltekit en proberen en projectboard oredenen 
+
+**Te doen**: best rommelig project board dus vandaag opschonen 
+
+**Vragen**: we hebben geen contact met de opdrachtgever maar zonder dat kunnen we niet echt verder. 
+
+**Problemen**: briefing hebben en werken met oude code die niet werkt vooral omdat het om dit goed te doen moet opnieuw
 
 
 
