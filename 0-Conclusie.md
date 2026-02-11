@@ -24,5 +24,12 @@ Conclusie 06/02
 Een aantal hebben de briefing ingepland, dus er is meer zekerheid binnen de teams. Sommige zijn nog steeds in afwachting.
 
 Vragen/problemen 
-Een team had gevraagd naar de sprint review, wanneer deze ingepland zijn. Dit is wel fijn om meer duidelijkheid over te krijgen voor de Teams. 
+Een team had gevraagd naar de sprint review, wanneer deze ingepland zijn. Dit is wel fijn om meer duidelijkheid over te krijgen voor de Teams.
 
+Conclusie 11/02
+we hebben gekeken naar projectboards de meeste zijn nog niet volledig of regelmatig bijgehouden
+
+**Vragen/problemen**
+1. Er zitten verschillen in de naamgeving van de userstories ( userstory als titel of verkort )
+2. Status word niet goed bijgehouden veel staat in progress terwijl het al klaar en/of niet mee bezig bent
+3. Omschijving van issues zijn niet volledig genoeg 
