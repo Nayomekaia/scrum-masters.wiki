@@ -42,7 +42,7 @@ _Team: Yamen & Chrezan_
 
 ## Standup 11/02
 
-projectboard opschonen alles in de juiste tabellen dus in progress waar je mee bezig bent. titels van issues toevoegen nu staat er allen [DOCUMENTATION]: hier moeten titles wat voor documentation. veel dingen in progress en dat is best veel 
+projectboard opschonen alles in de juiste tabellen dus in progress waar je mee bezig bent. titels van issues toevoegen nu staat er allen [DOCUMENTATION]: hier moeten titles wat voor documentation. veel dingen in progress en dat is best veel. pull request hoeft niet in je projectboard als die gelinkt is aan je issue anders is dubbel. hou status bij 
 
 ### Yamen
 **Gedaan:** briefing gehad gister en dus debriefing geschreven, debuggen van website want dat waren er veel eerste versie van design gemaakt
