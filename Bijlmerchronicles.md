@@ -74,5 +74,23 @@ Vragen:
 
 Problemen: 
 
+## Standup 06/02
+
+### Anouk
+
+Gedaan: les gegeven met sanne gister en we hebben maandag het database gedaan 
+
+Te doen: opdrachtgever afwachten en spelen met toegankelijkheid font
+
+
+
+### Ellen
+
+Gedaan: samen met anouk database gedaan gister config.files en deze ook gefixed 
+
+Te doen: verder database werken en tabellen toegevoegd 
+
+problemen : opdrachtgever briefing 
+
 
 
