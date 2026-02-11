@@ -105,3 +105,32 @@ Problemen
 
 **Vragen** 
 
+## Standup 11/02
+
+dit team heeft nog geen briefing gehad volgende week dinsdag. we hebben gekeken naar de projectboard en werken aan de status 6 issues kan je daar vandaag tegelijkertijd mee bezig zijn en issues. userstory in de titel is dat overzichtelijk om terug te vinden wij raden zelf aan om userstory in de description maar docenten doen dit wel anders. 
+
+### Rick
+
+**Gedaan**: eigen project ma en di staat ook in teamafspraken, code review gegeven, design gemaakt over ons en kaartjes en het project overgezet van statisch naar sveltekit project en feedback verwerkt
+
+**Te doen**: hamburger menu maken voor toolgankelijk
+
+**Problemen** geen
+
+**Vragen** geen
+
+
+### Maxime
+
+afwezig door tandarts
+
+
+### Miel
+
+**Gedaan**: dialog gewerkt nieuwe component en nieuwe design overzetten op dit component
+
+**Te doen**: verder met dit conponent en design en ik wil animatie met ui states erin en planning deze week pullrequest voor dit component
+
+**Problemen** nee
+
+**Vragen** nee
