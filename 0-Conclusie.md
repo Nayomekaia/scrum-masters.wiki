@@ -20,13 +20,13 @@ Deze onderwerpen zijn bij meerdere teams aan bod gekomen waarvan wij denken dat 
 2. De meeste hebben nog geen briefing gehad en geen contact opgezogd
 4. Alle non-FDNDers nog geen ervaring met Sveltekit en bezig met het leren van sveltekit
 
-Conclusie 06/02
+## Conclusie 06/02
 Een aantal hebben de briefing ingepland, dus er is meer zekerheid binnen de teams. Sommige zijn nog steeds in afwachting.
 
 Vragen/problemen 
 Een team had gevraagd naar de sprint review, wanneer deze ingepland zijn. Dit is wel fijn om meer duidelijkheid over te krijgen voor de Teams.
 
-Conclusie 11/02
+## Conclusie 11/02
 we hebben gekeken naar projectboards de meeste zijn nog niet volledig of regelmatig bijgehouden
 
 **Vragen/problemen**
