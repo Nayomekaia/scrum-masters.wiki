@@ -1,4 +1,4 @@
-_Team: Nadia & Wesley_
+_Team: Nadia, Alex & Wesley_
 
 ## Standup 04/02
 
@@ -86,3 +86,31 @@ Afwezig vanwege sollicitatie
 **Vragen:** Rubics zorgen over
 
 **Problemen:** 
+
+## Standup 11/02
+
+### Wesley
+
+**Gedaan:** onderzoek gedaan admin portaal en security, gewerkt met directs want moet afgeschermt voor opdrachtgever zodat hij niet in andere projecten 
+
+**Te doen:**  verder met database werken en admin
+
+**Vragen:** hoe kan ik users aan maken of acces krijgen
+
+**Problemen:** geen users aan maken database 
+
+
+### Nadia 
+
+**Gedaan:** gekeken naar andere plek veelgestelde vragen 
+
+**Te doen:** vandaag verder met die component en feedback vragen als ik tijd heb admin portaal design maken 
+
+**Vragen:** nee
+
+**Problemen:** nee
+
+
+### Alex
+
+ziek
