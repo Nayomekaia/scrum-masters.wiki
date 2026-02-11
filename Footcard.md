@@ -39,3 +39,24 @@ _Team: Yamen & Chrezan_
 **Vragen:** geen
 
 **Problemen:** geen contact gegevens 
+
+## Standup 11/02
+
+### Yamen
+**Gedaan:** 
+
+**Te doen:** 
+
+**Vragen:** geen
+
+**Problemen:** geen
+
+### Chrezan
+**Gedaan:** 
+
+**Te doen:** 
+ 
+**Vragen:** 
+
+**Problemen:** 
+
