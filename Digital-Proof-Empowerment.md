@@ -69,7 +69,7 @@ alia problemen komen wanneer met met sveltekit moest beginnen
  
 **Te doen**: 
 
-**vragen & problemen**: 
+**vragen & problemen**: geen
 
 ### Alia
 
@@ -77,6 +77,6 @@ alia problemen komen wanneer met met sveltekit moest beginnen
 
 **Te doen**: 
 
-**vragen & problemen**:
+**vragen & problemen**:geen
 
 
