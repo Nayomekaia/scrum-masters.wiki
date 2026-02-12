@@ -80,3 +80,25 @@ alia problemen komen wanneer met met sveltekit moest beginnen
 **vragen & problemen**:geen
 
 
+## Standup 12/02 
+
+### Ravi 
+
+**Gedaan**: Navigatie gemaakt en getest
+ 
+**Te doen**: Verder aan navigatie
+
+**vragen & problemen**: 
+
+### Alia
+
+**Gedaan**: Oude componenten gefixed om ook in de footer te gebruiken, bug veroorzaakt
+
+**Te doen**: bug proberen op te lossen 
+
+**vragen & problemen**: 
+
+
+
+
+
