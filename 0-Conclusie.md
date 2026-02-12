@@ -33,3 +33,7 @@ we hebben gekeken naar projectboards de meeste zijn nog niet volledig of regelma
 1. Er zitten verschillen in de naamgeving van de userstories ( userstory als titel of verkort )
 2. Status word niet goed bijgehouden veel staat in progress terwijl het al klaar en/of niet mee bezig bent
 3. Omschijving van issues zijn niet volledig genoeg 
+
+## Conclusie 12/02
+iedereen is nog verder met hun projectboard deze zijn verbeterd en opgeschoond. status bijhouden is nu goed bij de meeste groepjes. Ze gaan verder met verbeteren van hun projectboard door tabellen beter inrichten.
+
