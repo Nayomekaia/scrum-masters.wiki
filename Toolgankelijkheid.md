@@ -134,3 +134,40 @@ afwezig door tandarts
 **Problemen** nee
 
 **Vragen** nee
+
+
+
+
+## Standup 12/02
+
+### Rick
+
+**Gedaan**: gewerkt aan de header, bruikbare dingen eruit gehaald. SVG
+
+**Te doen**: Proberen de SVG te fixen onder het logo. 
+
+**Problemen/vragen** Responsive maken van de SVG (lijn onder logo) 
+
+
+
+### Maxime
+
+**Gedaan**: Bug onderzoeken, gekeken of slimme oplossing het oplost, niet gelukt. 
+
+**Te doen**: Vandaag een andere manier proberen. 
+
+**Problemen/vragen** Bug is lastig op te lossen.
+
+
+
+### Miel
+
+**Gedaan**: Het component uitgeschetst voor de opbouw. Project-board geopruimd en geordend
+
+**Te doen**: Verder aan de opbouw van het component
+
+**Problemen** 
+
+**Vragen** 
+
+Woensdag staat de briefing gepland. 
