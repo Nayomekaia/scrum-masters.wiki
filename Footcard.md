@@ -63,4 +63,23 @@ projectboard opschonen alles in de juiste tabellen dus in progress waar je mee b
 **Problemen:** nee
 
 
+## Standup 12/02
+
+### Yamen
+**Gedaan:** Debriefing afgerond en gestuurd naar de klant en goedgekeurd. Beschrijving issues en project-board verbeterd. 
+
+**Te doen:** Issues en user stories schrijven en aan project-board toepassen 
+
+**Vragen:** geen
+
+**Problemen:** geen
+
+### Chrezan
+**Gedaan:** Hetzelfde als Yamen
+
+**Te doen:** Hetzelfde als Yamen
+ 
+**Vragen:** nee
+
+**Problemen:** nee
 
