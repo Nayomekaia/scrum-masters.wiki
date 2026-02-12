@@ -112,5 +112,37 @@ Afwezig vanwege sollicitatie
 
 
 ### Alex
+ziek
+
+
+
+
+
+## Standup 11/02
+
+
+### Wesley 
+
+**Gedaan:** Issues in directus gefixed. 
+
+**Te doen:** Met Alex bespreken welke taken je verder kan oppakken. Anders het issue image optimalisetion oppakken.
+
+**Vragen:** RLS polisies aanpassen of niet? (Joost & Krijn)
+
+**Problemen:** Bepaalde polisies kunnen niet overgedragen worden. Joost ingelicht van het probleem maar nog geen reactie. Oneensheid tussen docenten. 
+
+
+### Nadia
+
+**Gedaan:** Veelgestelde vragen verplaatst begonnen met het design
+
+**Te doen:** verder aan design
+
+**Vragen:** nee
+
+**Problemen:** nee
+
+
+### Alex
 
 ziek
