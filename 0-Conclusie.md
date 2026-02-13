@@ -37,3 +37,7 @@ we hebben gekeken naar projectboards de meeste zijn nog niet volledig of regelma
 ## Conclusie 12/02
 iedereen is nog verder met hun projectboard deze zijn verbeterd en opgeschoond. status bijhouden is nu goed bij de meeste groepjes. Ze gaan verder met verbeteren van hun projectboard door tabellen beter inrichten.
 
+
+## Conclusie 13/02
+Iedereen weet waar die mee bezig is. Ik heb alleen wel nog het idee dat de meeste nog steeds geen grip hebben op het verschil van een epic en user story. 
+
