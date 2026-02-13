@@ -171,3 +171,39 @@ afwezig door tandarts
 **Vragen** 
 
 Woensdag staat de briefing gepland. 
+
+
+
+
+
+
+## Standup 12/02
+
+### Rick
+
+**Gedaan**: bezig met de header, styling gaat goed tot 900 pixels. 
+
+**Te doen**: Vandaag verder aan het logo
+
+**Problemen/vragen** Het werkt nog niet responsive
+
+
+### Maxime
+
+**Gedaan**: Bugs opgelost, uitzoeken sveltekit testen
+
+**Te doen**: 
+
+**Problemen/vragen** 
+
+
+
+### Miel
+
+**Gedaan**: Dialog component 
+
+**Te doen**: Nieuwe pull request maken voor dialog component
+
+**Problemen** Problemen met live link. 
+
+**Vragen** 
