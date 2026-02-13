@@ -57,3 +57,23 @@ team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept 
 
 
 
+## Standup 13/02
+
+### luuk 
+**Gedaan**: Project-board in elkaar getimmerd, niet verdergegaan met briefing. Meerdere designs gemaakt.
+
+**Te doen**: Verder aan design.
+
+**Vragen**: 
+
+**Problemen**: 
+
+
+###  elias
+**Gedaan**: Html opzet gemaakt, SVeltekit geleerd, routes aangepast. Probeer alvast te verdiepen in het andere project
+
+**Te doen**: verder aan HTML en CSS. 
+
+**Vragen**: 
+
+**Problemen**: 
