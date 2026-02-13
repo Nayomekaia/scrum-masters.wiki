@@ -1,5 +1,7 @@
 _Team: elias & luuk_
 
+_[project-board](https://github.com/orgs/fdnd-agency/projects/85/views/3)_ 
+
 ## Standup 04/02
 
 team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept in het project en wat de voorgaande project leden gedaan hebben. 
