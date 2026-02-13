@@ -101,4 +101,14 @@ alia problemen komen wanneer met met sveltekit moest beginnen
 
 
 
+## Online Standup 13/02 
+
+### Alia
+
+**Gedaan**: Solved the bug
+
+**Te doen**: Start met homepage, reusable components
+
+**vragen & problemen**: 
+
 
