@@ -177,7 +177,7 @@ Woensdag staat de briefing gepland.
 
 
 
-## Standup 12/02
+## Standup 13/02
 
 ### Rick
 
@@ -190,9 +190,9 @@ Woensdag staat de briefing gepland.
 
 ### Maxime
 
-**Gedaan**: Bugs opgelost, uitzoeken sveltekit testen
+**Gedaan**: Bugs opgelost
 
-**Te doen**: 
+**Te doen**: uitzoeken de manier van SvelteKit testen
 
 **Problemen/vragen** 
 
@@ -200,10 +200,10 @@ Woensdag staat de briefing gepland.
 
 ### Miel
 
-**Gedaan**: Dialog component 
+**Gedaan**: Dialog component.
 
-**Te doen**: Nieuwe pull request maken voor dialog component
+**Te doen**: Nieuwe pull request maken voor dialog component.
 
-**Problemen** Problemen met live link. 
+**Problemen** Problemen met live link in pull request.
 
 **Vragen** 
