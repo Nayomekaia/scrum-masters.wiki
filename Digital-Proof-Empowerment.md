@@ -112,3 +112,20 @@ alia problemen komen wanneer met met sveltekit moest beginnen
 **vragen & problemen**: 
 
 
+## Standup 18/02 
+
+projectboard ziet er goed uit zit veel in review, status klopt niet helemaal sommige issues kunnen gesloten en geen start en eind datum dus die kunnen er nog toegevoegd worden 
+
+https://github.com/orgs/fdnd-agency/projects/101/views/1
+
+
+### Ravi
+
+ziek
+
+### Alia
+
+**Gedaan**: werk nogsteeds aan homepagina en werk aan de sidebar die ik aan het debuggen ben en ik wil iets maken een soort informatie section 
+
+**Te doen**:  vandaag ga ik daarmee verder 
+
