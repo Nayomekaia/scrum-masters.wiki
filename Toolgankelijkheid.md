@@ -207,3 +207,29 @@ Woensdag staat de briefing gepland.
 **Problemen** Problemen met live link in pull request.
 
 **Vragen** 
+
+## Standup 18/02
+
+projectboard status beter bijhouden voor de rest ziet projectboard er goed uit, beter om start en einddatum toevoegen 
+
+https://github.com/orgs/fdnd-agency/projects/8
+
+### Rick
+
+**Gedaan**: stylguide gemaakt met colomn mix en componenten gemaakt zoals kaartje en data in het database gezet
+
+**Te doen**: sprintreview zometeen en daarna verder
+
+### Maxime
+
+**Gedaan**: pull request review gegeven en meer geleerd in sveltekit
+
+**Te doen**: voorbereiden sprintreview en dan issues maken plan voor mezelf maken
+
+
+### Miel
+
+**Gedaan**: animaties gewerkt, succes error en loading state gemaakt en dialog component feedback verwerkt
+
+**Te doen**: voorbereiden sprint review
+
