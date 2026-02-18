@@ -115,9 +115,6 @@ Afwezig vanwege sollicitatie
 ziek
 
 
-
-
-
 ## Standup 11/02
 
 
@@ -146,3 +143,26 @@ ziek
 ### Alex
 
 ziek
+
+
+## Standup 18/02
+
+projectboard ziet er goed uit, status updated en wat nu gedaan word in progress wat niet gedaan word nu terug naar todo. verder zit ziet er goed uit. zitten goed op schema 
+
+https://github.com/orgs/fdnd-agency/projects/79
+
+### Wesley 
+
+uit het team? maandag waarschijnlijk dinsdag beginnen met stage ? miss even contact opnemen met wesley
+
+### Nadia
+
+**Gedaan:**  breakdown schets en klein begin aan deskboard pagina
+
+**Te doen:** vandaag verder mee en met joost hulp vragen voor acces directus
+
+### Alex
+
+**Gedaan:** begonnen login pagina bouwen en responsive maken
+
+**Te doen:** ga er vandaag verder mee 
