@@ -63,3 +63,26 @@ we hebben projectboard bekeken en ook zij hebben userstory in de titel. status k
 **Vragen:** geen
 
 **Problemen:** geen
+
+## Standup 18/02
+
+projectboard ziet er goed uit vergeet niet te asignen aan elkaar zodat het duidelijk is wie wat doet en status beter bijhouden. 
+userstories titels overlegd en gaan dat nog veranderen, nog begin en eind datum toevoegen.
+
+### Iris
+**Gedaan:** import gerefactord en mappen structuur beter gemaakt en toegankelijkheid bug opgelost en website getest op safari 
+
+**Te doen:** verder met de bug en met melissa bespreken over aanpak en keuzes van voorgaande team
+
+**Vragen:** geen
+
+**Problemen:** geen
+
+### Melisa
+**Gedaan:** issues gemaakt voor refractoren en footer verder gemaakt 
+
+**Te doen:** mentoren en daarna verder refractoren, pull request maken voor footer 
+
+**Vragen:** geen
+
+**Problemen:**  niet veel ervaring met refactoren en iris of docent gaat helpen
