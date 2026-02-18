@@ -83,3 +83,22 @@ projectboard opschonen alles in de juiste tabellen dus in progress waar je mee b
 
 **Problemen:** nee
 
+
+## Standup 18/02
+
+projectboard ziet er goed uit, geen colomn voor userstory maar in een label, userstories ook weer opsplitsen in taken nu zijn de userstories zelf ook best groot ze gebruiken geen sub issues. status is wel up to date. zelf wel assignen aan taken zodat het duidelijk is wie wat doet. ze gebruiken al start en eind datum. 
+
+
+https://github.com/orgs/fdnd-agency/projects/84
+
+### Yamen
+**Gedaan:** ik ben bezig profile pagina design en issues opgepakt rondom deze pagina gekeken naar userstories, en heb duidelijkere issues beschijvingen gemaakt. 
+
+**Te doen:** verder met design en ik ga verder met feedback verwerken 
+
+
+### Chrezan
+
+**Gedaan:** login pagina al design gemaakt ben begonnen met code bijna klaar nog even debuggen 
+
+**Te doen:** ander issue opakken magic link en uitzoeken bug login pagina
