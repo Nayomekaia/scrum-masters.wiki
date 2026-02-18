@@ -112,3 +112,23 @@ Gedaan: Database tabellen toegevoegd
 Te doen: Errors fixen in Aslint
 
 
+## Standup 18/02
+
+projectboard ziet er goed uit, status klopt vandaag komen er issues bij en dan gaan we morgen dieper kijken op hun projectboard.
+heel veel in todo staan is het wel overzichtelijk als er zoveel in staat. 
+
+https://github.com/orgs/fdnd-agency/projects/83/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C224127213%2C224127215%2C%22Linked+pull+requests%22%2C%22Labels%22%2C%22Sub-issues+progress%22%2C224127217%2C224127218%2C%22Type%22%2C%22Status%22%5D
+
+### Anouk
+
+Gedaan: briefing gehad 
+
+Te doen: kijken naar het design
+
+
+### Alun
+
+Gedaan: briefing gehad met de opdrachtgever en gekeken wat de belangerijkste funcinaliteiten is en blij is met de huistijl. hierin moeten er dingen verbeterd worden
+
+Te doen: issues maken naar aandleiding van de briefing
+
