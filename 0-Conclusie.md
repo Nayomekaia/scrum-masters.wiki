@@ -41,3 +41,5 @@ iedereen is nog verder met hun projectboard deze zijn verbeterd en opgeschoond. 
 ## Conclusie 13/02
 Iedereen weet waar die mee bezig is. Ik heb alleen wel nog het idee dat de meeste nog steeds geen grip hebben op het verschil van een epic en user story. 
 
+## Conclusie 18/02
+Bijna alle teams werken niet met een begin en einddatum en de vraag was ook waar moeten de datum op sommige hadden deze op de userstories en sommige op features. 
