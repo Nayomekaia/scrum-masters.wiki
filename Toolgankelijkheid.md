@@ -233,3 +233,23 @@ projectboard status beter bijhouden voor de rest ziet projectboard er goed uit, 
 
 **Te doen**: voorbereiden sprint review
 
+
+## Standup 19/02
+
+
+### Rick
+
+**Gedaan**: Nog steeds aan de header, draft, 23 comments op oude code. Sprint review gehad. 
+
+**Te doen**: 23 comments op oude code verwerken
+
+### Maxime
+
+**Gedaan**: Flinke bug in inlog systeem. Sprint review gehad. 
+
+**Te doen**: Vandaag verder aan de bug
+
+### Miel
+
+Huisarts
+
