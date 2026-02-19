@@ -71,7 +71,7 @@ team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept 
 **Problemen**: 
 
 
-###  elias
+### Elias
 **Gedaan**: Html opzet gemaakt, SVeltekit geleerd, routes aangepast. Probeer alvast te verdiepen in het andere project
 
 **Te doen**: verder aan HTML en CSS. 
@@ -83,10 +83,10 @@ team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept 
 
 ## Standup 19/02
 
-###  elias
+### Elias
 
 **Gedaan**: Skelet van HTML, Luuk heeft het design aangepast.
 
-**Te doen**: Skelet aanpassen op Luuks nieuwe design.
+**Te doen**: Skelet aanpassen op Luuks nieuwe design. Briefing is ook vandaag online.
 
-**Vragen / problemen**: Niet zeker wat er gebeurd wanneer Luuk zijn stage begint. 
+**Vragen / problemen**: Niet zeker wat er gebeurd wanneer Luuk zijn stage begint.
