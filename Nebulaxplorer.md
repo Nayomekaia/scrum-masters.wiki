@@ -73,7 +73,7 @@ userstories titels overlegd en gaan dat nog veranderen, nog begin en eind datum 
 ### Iris
 **Gedaan:** import gerefactord en mappen structuur beter gemaakt en toegankelijkheid bug opgelost en website getest op safari 
 
-**Te doen:** verder met de bug en met melissa bespreken over aanpak en keuzes van voorgaande team
+**Te doen:** verder met de bug en met melisa bespreken over aanpak en keuzes van voorgaande team
 
 **Vragen:** geen
 
@@ -87,3 +87,23 @@ userstories titels overlegd en gaan dat nog veranderen, nog begin en eind datum 
 **Vragen:** geen
 
 **Problemen:**  niet veel ervaring met refactoren en iris of docent gaat helpen
+
+
+## Standup 19/02
+
+### Iris
+
+**Gedaan:** Mentoren, begin aan syntistic testemonial, 4/5 pull requests gemerged
+
+**Te doen:** syntistic testemonial afmaken om morgen te presenteren
+
+**Vragen / problemen:** 
+
+
+### Melisa
+
+**Gedaan:** Mentoren, refactoren, laatste dingen van de footer afmaken.
+
+**Te doen:** Footer mergen, refactoren van code, opsplitsen van componenten. 
+
+**Vragen / problemen:** 
