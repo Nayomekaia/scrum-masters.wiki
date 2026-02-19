@@ -1,5 +1,7 @@
 _Team: Rick, Miel & Maksim_
 
+[project-board](https://github.com/orgs/fdnd-agency/projects/8)
+
 ## Standup 04/02
 
 Het team heeft aan de workshop gewerkt zo hebben ze samen een teamcanvas gemaakt, team afspraken gemaakt en dit vastgelegd in een contributing file. ze hebben de handover file gelezen en samengevat. Ook zijn ze begonnen van testen van de oude website.
@@ -210,9 +212,7 @@ Woensdag staat de briefing gepland.
 
 ## Standup 18/02
 
-projectboard status beter bijhouden voor de rest ziet projectboard er goed uit, beter om start en einddatum toevoegen 
-
-https://github.com/orgs/fdnd-agency/projects/8
+projectboard status beter bijhouden voor de rest ziet projectboard er goed uit, beter om start en einddatum toevoegen.
 
 ### Rick
 
