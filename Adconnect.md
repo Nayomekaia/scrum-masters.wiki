@@ -172,6 +172,8 @@ uit het team? maandag waarschijnlijk dinsdag beginnen met stage ? miss even cont
 
 ## Standup 19/02
 
+Project-board ziet er goed uit, goed op de planning.
+
 ### Nadia
 
 **Gedaan:** Deskboard gewerkt, 
