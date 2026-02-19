@@ -132,3 +132,18 @@ Gedaan: briefing gehad met de opdrachtgever en gekeken wat de belangerijkste fun
 
 Te doen: issues maken naar aandleiding van de briefing
 
+
+## Standup 19/02
+
+### Anouk
+
+Gedaan: Figma redesignen en designen van pagina's.
+
+Te doen: Meer pagina's designen, dynamisch kleurenpallet. Vandaag retrospect. 
+
+### Alun
+
+Gedaan: Issues aangemaakt
+
+Te doen: opdelen, board opschonen (minder in todo)
+
