@@ -141,7 +141,7 @@ ziek
 
 ### Alia
 
-**Gedaan**: 
+**Gedaan**: verder aan homepagina, information section, style aanpassen. 
 
-**Te doen**:
+**Te doen**: Fix the styles on homepage. Als vroeg klaar is, andere components restyling. 
 
