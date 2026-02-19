@@ -2,6 +2,8 @@ _Team: Nadia, Alex & Wesley_
 
 ## Standup 04/02
 
+[project-board](https://github.com/orgs/fdnd-agency/projects/79/views/1)
+
 ### Wesley 
 
 **Gedaan:** Contributing MD aangepast, issues doorgenomen en een lighthouse report gemaakt.
@@ -166,3 +168,18 @@ uit het team? maandag waarschijnlijk dinsdag beginnen met stage ? miss even cont
 **Gedaan:** begonnen login pagina bouwen en responsive maken
 
 **Te doen:** ga er vandaag verder mee 
+
+
+## Standup 19/02
+
+### Nadia
+
+**Gedaan:** Deskboard gewerkt, 
+
+**Te doen:** Sprint review, feedback van klant doornemen, nieuwe user stories maken, herkansing. 
+
+### Alex
+
+**Gedaan:** crashen van user data. Oplossen bug.
+
+**Te doen:** Sprint review, sprint-planning opstellen
