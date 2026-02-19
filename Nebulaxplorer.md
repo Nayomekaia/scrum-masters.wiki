@@ -91,6 +91,8 @@ userstories titels overlegd en gaan dat nog veranderen, nog begin en eind datum 
 
 ## Standup 19/02
 
+Project-board ziet er goed uit, goed op de planning.
+
 ### Iris
 
 **Gedaan:** Mentoren, begin aan syntistic testemonial, 4/5 pull requests gemerged
