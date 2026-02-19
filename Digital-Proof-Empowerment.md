@@ -130,3 +130,18 @@ ziek
 
 **Te doen**:  vandaag ga ik daarmee verder 
 
+
+## Standup 19/02 
+
+### Ravi
+
+**Gedaan**: Ziek
+
+**Te doen**: Sprint review, testen van website
+
+### Alia
+
+**Gedaan**: 
+
+**Te doen**:
+
