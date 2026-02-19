@@ -79,3 +79,14 @@ team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept 
 **Vragen**: 
 
 **Problemen**: 
+
+
+## Standup 19/02
+
+###  elias
+
+**Gedaan**: Skelet van HTML, Luuk heeft het design aangepast.
+
+**Te doen**: Skelet aanpassen op Luuks nieuwe design.
+
+**Vragen / problemen**: Niet zeker wat er gebeurd wanneer Luuk zijn stage begint. 
