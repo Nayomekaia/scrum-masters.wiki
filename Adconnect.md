@@ -185,3 +185,19 @@ Project-board ziet er goed uit, goed op de planning.
 **Gedaan:** crashen van user data. Oplossen bug.
 
 **Te doen:** Sprint review, sprint-planning opstellen
+
+
+
+## Standup 19/02
+
+### Nadia
+
+**Gedaan:** 
+
+**Te doen:** 
+
+### Alex
+
+**Gedaan:** 
+
+**Te doen:** 
