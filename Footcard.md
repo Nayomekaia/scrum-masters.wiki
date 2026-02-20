@@ -108,13 +108,13 @@ projectboard ziet er goed uit, geen colomn voor userstory maar in een label, use
 
 ### Yamen
 
-**Gedaan:** 
+**Gedaan:** Sprint review, feedback op design. 
 
-**Te doen:** 
+**Te doen:** Bezig retrospect. Feedback toepassen van klant. 
 
 
 ### Chrezan
 
-**Gedaan:** 
+**Gedaan:** Sprint review, gewerkt aan nieuwe issue. login systeem via magic link. Endpoints schrijven. Hoe werkt de email via magic link. 
 
-**Te doen:** 
+**Te doen:** Retrospect, verder aan magic link. 
