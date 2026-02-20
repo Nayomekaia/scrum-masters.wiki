@@ -188,16 +188,18 @@ Project-board ziet er goed uit, goed op de planning.
 
 
 
-## Standup 19/02
+## Standup 20/02
 
 ### Nadia
 
-**Gedaan:** 
+**Gedaan:** deskboard afgerond, en pull request gemerged. Sprint review, design laten zien. Klant tevreden over de klant. Herkansing an gewerkt
 
-**Te doen:** 
+**Te doen:** Aan de retrospect. 
 
 ### Alex
 
-**Gedaan:** 
+**Gedaan:** Sprint review, alle merge requests doorgevoerd. Is links problemen opgelost. 
 
-**Te doen:** 
+**Te doen:** Issues aangemaakt voor komende sprints. Retro spect opgesteld. 
+
+**problemen / vragen:** Niet heel helder hoe ik kan toevoegen aan de studenten.
