@@ -145,3 +145,18 @@ ziek
 
 **Te doen**: Fix the styles on homepage. Als vroeg klaar is, andere components restyling. 
 
+
+
+## Standup 20/02 
+
+### Ravi
+
+**Gedaan**: Testen van performence en accessibility. 
+
+**Te doen**: Vandaag verder daaraan en de browserstest. Daarna retrospect. 
+
+### Alia
+
+**Gedaan**: Gewerkt aan performence en acc. werken aan andere components responsive maken. Placeholders replaced with real data.
+
+**Te doen**: Retrospect. 
