@@ -149,3 +149,21 @@ Gedaan: Issues aangemaakt
 
 Te doen: opdelen, board opschonen (minder in todo)
 
+
+
+## Standup 20/02
+
+### Anouk
+
+Gedaan: Dynamische color palet gemaakt, en namen aangepast. Verder gegaan met design en user stories en issues geschreven. 
+
+Te doen: Agenda pagina stijlen en componenten maken in Figma. 
+
+### Alun
+
+Gedaan: Project-board opgeschoond. 
+
+Te doen: Designen van admin dashboard en mentoren. 
+
+Problemen / vragen: Onduidelijkheid bij functie mentoren als software developer.
+
