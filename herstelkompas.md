@@ -96,8 +96,8 @@ team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept 
 
 ### Elias
 
-**Gedaan**: 
+**Gedaan**: Gisteren briefing, design laten zien. Ze vonden het design goed. 
 
-**Te doen**: 
+**Te doen**: Vandaag beginnen aan de debriefing. Wilt misschien een workshop geven over gebruik van componenten. Werken aan retropspect.
 
-**Vragen / problemen**: 
+**Vragen / problemen**: Luuk gaat na de vakantie weg, dus 1 dag in de week werken. Zit alleen in het project, hoe nu verder? 
