@@ -159,4 +159,4 @@ ziek
 
 **Gedaan**: Gewerkt aan performence en acc. werken aan andere components responsive maken. Placeholders replaced with real data.
 
-**Te doen**: Retrospect. 
+**Te doen**: Verder aan componenten responsive maken en de retrospect. 
