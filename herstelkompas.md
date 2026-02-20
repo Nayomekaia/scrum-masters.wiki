@@ -90,3 +90,14 @@ team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept 
 **Te doen**: Skelet aanpassen op Luuks nieuwe design. Briefing is ook vandaag online.
 
 **Vragen / problemen**: Niet zeker wat er gebeurd wanneer Luuk zijn stage begint.
+
+
+## Standup 20/02
+
+### Elias
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen / problemen**: 
