@@ -1,5 +1,7 @@
 _Team: Yamen & Chrezan_
 
+https://github.com/orgs/fdnd-agency/projects/84
+
 ## Standup 04/02
 
 ### Yamen
@@ -89,8 +91,6 @@ projectboard opschonen alles in de juiste tabellen dus in progress waar je mee b
 projectboard ziet er goed uit, geen colomn voor userstory maar in een label, userstories ook weer opsplitsen in taken nu zijn de userstories zelf ook best groot ze gebruiken geen sub issues. status is wel up to date. zelf wel assignen aan taken zodat het duidelijk is wie wat doet. ze gebruiken al start en eind datum. 
 
 
-https://github.com/orgs/fdnd-agency/projects/84
-
 ### Yamen
 **Gedaan:** ik ben bezig profile pagina design en issues opgepakt rondom deze pagina gekeken naar userstories, en heb duidelijkere issues beschijvingen gemaakt. 
 
@@ -102,3 +102,19 @@ https://github.com/orgs/fdnd-agency/projects/84
 **Gedaan:** login pagina al design gemaakt ben begonnen met code bijna klaar nog even debuggen 
 
 **Te doen:** ander issue opakken magic link en uitzoeken bug login pagina
+
+
+## Standup 20/02
+
+### Yamen
+
+**Gedaan:** 
+
+**Te doen:** 
+
+
+### Chrezan
+
+**Gedaan:** 
+
+**Te doen:** 
