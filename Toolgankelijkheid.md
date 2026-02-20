@@ -253,3 +253,30 @@ projectboard status beter bijhouden voor de rest ziet projectboard er goed uit, 
 
 Huisarts
 
+
+
+
+## Standup 20/02
+
+
+### Rick
+
+**ziek**: 
+
+### Maxime
+
+**Gedaan**: Bug in de pull request, feedback ontvangen van teamleden. Wachten op Joost. 
+
+**Te doen**: Werken aan opdracht voor eigen studie. 
+
+### Miel
+
+**Gedaan**: Begonnen met card componenten. Aan het design gewerkt en getest. 
+
+**Te doen**: Verder aan de card component. 
+
+Gegeven tip: retrospect vandaag doen
+
+
+
+
