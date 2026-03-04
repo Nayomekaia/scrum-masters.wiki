@@ -167,3 +167,14 @@ Te doen: Designen van admin dashboard en mentoren.
 
 Problemen / vragen: Onduidelijkheid bij functie mentoren als software developer.
 
+## Standup 20/04
+
+### Alun
+
+Gedaan: Herkansing voorbereiden
+
+Te doen: Inlog/aanmeld pagina designen en admin designen.
+
+Problemen / vragen: Geen
+
+
