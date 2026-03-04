@@ -167,7 +167,7 @@ Te doen: Designen van admin dashboard en mentoren.
 
 Problemen / vragen: Onduidelijkheid bij functie mentoren als software developer.
 
-## Standup 20/04
+## Standup 04/03
 
 ### Alun
 
