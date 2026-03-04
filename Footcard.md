@@ -118,3 +118,23 @@ projectboard ziet er goed uit, geen colomn voor userstory maar in een label, use
 **Gedaan:** Sprint review, gewerkt aan nieuwe issue. login systeem via magic link. Endpoints schrijven. Hoe werkt de email via magic link. 
 
 **Te doen:** Retrospect, verder aan magic link. 
+
+
+## Standup 04/03
+
+### Yamen
+
+**Gedaan:** Design van profiel afgemaakt, begonnen met coderen en pull request aangemaakt. Ook gewerkt aan sprint planning
+
+**Te doen:** CSS toevoegen aan detail pagina en verder aan data. 
+
+**Problemen/vragen:** Moet de pull request klein of groot zijn?
+
+
+### Chrezan
+
+**Gedaan:** Gewerkt aan de inlog pagina, pull request gemaakt en feedback ontvangen en verwerkt en gewerkt aan de sprint-planning
+
+**Te doen:** Pull req van Yamen beoordelen.
+
+**Problemen/vragen:** API key nodig van klant, nog geen antwoord gekregen. Hoe maak je een sprint-planning.
