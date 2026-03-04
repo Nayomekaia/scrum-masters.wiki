@@ -280,3 +280,33 @@ Gegeven tip: retrospect vandaag doen
 
 
 
+## Standup 04/03
+
+
+### Rick
+
+**Gedaan**: Component uitgewerkt met data en in de database gezet. Sprint planning.
+
+**Te doen**: Mentoren en vanmiddag aan de slag met woensdag onderzoek.
+
+**Problemen/vragen**: Geen
+
+### Maxime
+
+**Gedaan**: Directus database ingericht. 
+
+**Te doen**: data erin zetten en code werkend maken.
+
+**Problemen/vragen**: geen
+
+### Miel
+
+**Gedaan**: Sprint planning en poker plannen. Pagina code. 
+
+**Te doen**: Mentoren, onderzoek van woensdag. 
+
+**Problemen/vragen**: Kon er niet doorheen tabben, Krijn geholpen. 
+
+
+
+
