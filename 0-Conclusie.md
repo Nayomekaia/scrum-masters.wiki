@@ -43,3 +43,7 @@ Iedereen weet waar die mee bezig is. Ik heb alleen wel nog het idee dat de meest
 
 ## Conclusie 18/02
 Bijna alle teams werken niet met een begin en einddatum en de vraag was ook waar moeten de datum op sommige hadden deze op de userstories en sommige op features. 
+
+## Conclusie 4/04
+alle teams zijn goed op weg.
+Er is verwarring wat de rol is van backenders in mentorprogramma en lopen hier in vast en meer informatie wat een research dag inhoud en waarom wij dit doen. 
