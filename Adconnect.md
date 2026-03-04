@@ -203,3 +203,22 @@ Project-board ziet er goed uit, goed op de planning.
 **Te doen:** Issues aangemaakt voor komende sprints. Retro spect opgesteld. 
 
 **problemen / vragen:** Niet heel helder hoe ik kan toevoegen aan de studenten.
+
+
+## Standup 20/04
+
+
+### Wesley
+
+**Gedaan:** 
+
+**Te doen:** 
+
+
+### Alex
+
+**Gedaan:** 
+
+**Te doen:** 
+
+**problemen / vragen:** 
