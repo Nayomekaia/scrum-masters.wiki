@@ -109,3 +109,24 @@ Project-board ziet er goed uit, goed op de planning.
 **Te doen:** Footer mergen, refactoren van code, opsplitsen van componenten. 
 
 **Vragen / problemen:** 
+
+
+
+
+## Standup 04/03
+
+### Iris
+
+**Gedaan:** CSS workshop gementored. Fetch voor nieuws overzicht pagina.
+
+**Te doen:** Verder werken aan het woensdag onderzoek dag.  
+
+**Vragen / problemen:** Geen
+
+### Melisa
+
+**Gedaan:** Epic aangescherpt, epics herschreven. 
+
+**Te doen:** Geholpen met mentoren. Werken aan de footer. 
+
+**Vragen / problemen:** Paniek aanval door mentoren, minder energie. Moeite met studenten aanspreken. 
