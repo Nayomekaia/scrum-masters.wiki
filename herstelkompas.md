@@ -101,3 +101,13 @@ team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept 
 **Te doen**: Vandaag beginnen aan de debriefing. Wilt misschien een workshop geven over gebruik van componenten. Werken aan retropspect.
 
 **Vragen / problemen**: Luuk gaat na de vakantie weg, dus 1 dag in de week werken. Zit alleen in het project, hoe nu verder? 
+
+## Standup 04/03
+
+### Elias
+
+**Gedaan**: Uitzoeken hoe Github werkt. Ordenen van project-board, nieuwe Epics en user stories gemaakt. 
+
+**Te doen**: Werken aan HTML. Eventueel presentatie?
+
+**Vragen / problemen**: Labels met epic en user story. Iemand nodig om te helpen met labels aanmaken. 
