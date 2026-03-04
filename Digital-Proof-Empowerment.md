@@ -160,3 +160,23 @@ ziek
 **Gedaan**: Gewerkt aan performence en acc. werken aan andere components responsive maken. Placeholders replaced with real data.
 
 **Te doen**: Verder aan componenten responsive maken en de retrospect. 
+
+
+
+## Standup 04/03 
+
+### Ravi
+
+**Gedaan**: Feedback van Krijn over progressive enhancement. ZOnder Javascript werkt het ook nog. Een component gefixed. 
+
+**Te doen**: Aan de slag met onderzoeksdag
+
+**Vragen/problemen**: Geen
+
+### Alia
+
+**Gedaan**: Een aantal branches aan gewerkt met merge conflicts. Epics en user stories aangemaakt. 
+
+**Te doen**: Vandaag verder aan onderzoek
+
+**Vragen/problemen**: Geen
