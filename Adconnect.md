@@ -210,15 +210,17 @@ Project-board ziet er goed uit, goed op de planning.
 
 ### Wesley
 
-**Gedaan:** 
+**Gedaan:** Zelfstudie in CSS, gekeken naar merche req van Alex. Gewerkt aan pagina om CSS te herschrijven. 
 
-**Te doen:** 
+**Te doen:** Verder aan Admin portaal.
+
+**problemen / vragen:** Snapt niet veel van CSS, probeert geen AI te gebruiken. 
 
 
 ### Alex
 
-**Gedaan:** 
+**Gedaan:** Merge req openstaan, nog verder gerefactord en gefixed. 
 
-**Te doen:** 
+**Te doen:** Begin gemaakt aan pagina met alle admin overzicht. 
 
-**problemen / vragen:** 
+**problemen / vragen:** Geen blokkades. 
