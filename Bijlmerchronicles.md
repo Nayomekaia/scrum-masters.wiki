@@ -177,4 +177,14 @@ Te doen: Inlog/aanmeld pagina designen en admin designen.
 
 Problemen / vragen: Geen
 
+## Standup 05/03
+
+### Alun
+
+Gedaan: admin pagina overgezet naar code 
+
+Te doen: login registratie designen en daarna coderen
+
+Problemen / vragen: Geen
+
 
