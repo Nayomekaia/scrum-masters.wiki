@@ -307,6 +307,25 @@ Gegeven tip: retrospect vandaag doen
 
 **Problemen/vragen**: Kon er niet doorheen tabben, Krijn geholpen. 
 
+## Standup 04/03
+
+
+### Rick
+
+*
+
+### Maxime
+
+**Gedaan**: data overgezet en is gelukt en ben nu bezig applicatie werkend krijgen in directus en directus zelf te leren 
+
+**Te doen**: veder werken met directus. 
+
+**Problemen/vragen**: verzoeken directus maar ik kan dit uitvogelen en daar ga ik mee aan de slag
+
+### Miel
+
+*
+
 
 
 
