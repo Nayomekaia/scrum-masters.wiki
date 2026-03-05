@@ -1,4 +1,4 @@
-_Team: Nadia, Alex & Wesley_
+_Team: Alex & Wesley_
 
 ## Standup 04/02
 
@@ -224,3 +224,23 @@ Project-board ziet er goed uit, goed op de planning.
 **Te doen:** Begin gemaakt aan pagina met alle admin overzicht. 
 
 **problemen / vragen:** Geen blokkades. 
+
+## Standup 20/04
+
+
+### Wesley
+
+**Gedaan:** admin deashboard gefixed, iconen, mascotte, etc feature en userstory klaar 
+
+**Te doen:** kijken wat er gedaan moet worden en userstory en features maken en oppakken en begin te maken aan een nieuwe taak 
+
+**problemen / vragen:** geen
+
+
+### Alex
+
+**Gedaan:** documenten pagina gewerkt heb ik uitgewerkt, vandaag oplossingen zoals loading etc 
+
+**Te doen:** en nu nog meer verder werken documenten pagina
+
+**problemen / vragen:** geen
