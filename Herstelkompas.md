@@ -111,3 +111,17 @@ team heeft al stappen gemaakt ze hebben teamafspraken gemaakt, en zich verdiept 
 **Te doen**: Werken aan HTML. Eventueel presentatie?
 
 **Vragen / problemen**: Labels met epic en user story. Iemand nodig om te helpen met labels aanmaken. 
+
+## Standup 11/03
+
+### Elias
+
+Het projectboard ziet er goed uit. Er ontbreken alleen nog labels en acceptatiecriteria bij de user stories. Bij de features staan deze al wel, dus ze moeten alleen nog bij de user stories worden toegevoegd.
+
+**Gedaan**: Ik heb een presentatie gemaakt over SvelteKit, waarin ik vanuit een React-perspectief heb uitgelegd hoe we componenten kunnen hergebruiken. Daarbij heb ik laten zien hoe we componenten meer reusable en dus beter bruikbaar kunnen maken. Goede componentstructuur is namelijk een krachtige tool binnen frontend development.
+Daarnaast wil ik binnenkort ook nog een presentatie geven over authentication.
+
+**Te doen**: Presentatie voorbereiden.
+
+**Vragen / problemen**: Luuk is momenteel erg druk met zijn stage en heeft daardoor geen tijd om mij feedback te geven. Volgende week moeten we de homepage laten zien, dus ik vraag me af hoe we dit verder gaan aanpakken.
+Ik heb eigenlijk andere frontenders nodig om mee te werken. Is het mogelijk dat ik tijdelijk aansluit bij andere groepjes?
