@@ -130,3 +130,21 @@ Project-board ziet er goed uit, goed op de planning.
 **Te doen:** Geholpen met mentoren. Werken aan de footer. 
 
 **Vragen / problemen:** Paniek aanval door mentoren, minder energie. Moeite met studenten aanspreken. 
+
+## Standup 11/03
+
+### Iris
+
+**Gedaan:** ben bezig met partners pagina en de requirements zijn niet duidelijk daardoor verheldering vragen opdrachtgever 
+
+**Te doen:** mentoren en bugs die ik kan oplossen en documentatie bijwerken 
+
+**Vragen / problemen:** duidelijkheid voor de requirements van partners pagina, hoe gaat dat met wordpress en alles gaat traag 
+
+### Melisa
+
+**Gedaan:** geen tijd gehad voor school 
+
+**Te doen:** css doen voor de teampagina klant wil niet met dircetus werken met wordpress en daarom ga ik met de frontend aan de slag vandaag 
+
+**Vragen / problemen:** geen acces tot wordpress, miss haal ik mijn requirments niet voor mijn opleiding op deze manier
