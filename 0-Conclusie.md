@@ -47,3 +47,6 @@ Bijna alle teams werken niet met een begin en einddatum en de vraag was ook waar
 ## Conclusie 4/04
 alle teams zijn goed op weg.
 Er is verwarring wat de rol is van backenders in mentorprogramma en lopen hier in vast en meer informatie wat een research dag inhoud en waarom wij dit doen. 
+
+## Conclusie 11/03
+er waren heel weinig teams om een goede conclusie te trekken. onze conclusie is dat de projectsboard nog steeds niet helemaal goed zijn maar beginnen wel meer op elkaar te lijken. we hebben onze presentatie sheet alsnog vandaag gedeeld in teams zodat naamgeving van labels, colummen en algemene onderwerpen duidelijk zijn voor elk team.
