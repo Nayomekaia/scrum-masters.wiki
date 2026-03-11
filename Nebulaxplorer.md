@@ -133,6 +133,8 @@ Project-board ziet er goed uit, goed op de planning.
 
 ## Standup 11/03
 
+projectboard ziet er goed uit alle labels zijn er alleen pokerplanning staat bij size moet die niet in estimate en er staat heel veel in progress. werk vooral aan de status en vergeet niet het assignen. en alle beschrijvingen van de issues zijn heel uitgebreid en goed 
+
 ### Iris
 
 **Gedaan:** ben bezig met partners pagina en de requirements zijn niet duidelijk daardoor verheldering vragen opdrachtgever 
