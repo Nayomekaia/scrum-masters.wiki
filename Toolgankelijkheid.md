@@ -326,6 +326,26 @@ Gegeven tip: retrospect vandaag doen
 
 *
 
+## Standup 11/03
+
+projectboard epic colomn toevoegen en no status colunm weghalen, label uren voor pokerplanning naam veranderen naar estimate en moscow veranderen naar priority dus de naamgeving verandereden naar fdnd agency standaard labels. en voor de rest klopt de status en ziet het er goed uit 
+
+### Rick
+
+*
+
+### Maxime
+
+*
+
+### Miel
+
+**Gedaan**: componente libary opstellen en er werkte iets niet met de performance audit dus kon niet veder met loading state 
+
+**Te doen**: voor nu vragen van sprint review voor te bereiden en ben nu aan het mentoren
+
+**Problemen/vragen**: geen problemen alleen performance audit en dit gaan we 13:00 bespreken 
+
 
 
 
