@@ -50,3 +50,7 @@ Er is verwarring wat de rol is van backenders in mentorprogramma en lopen hier i
 
 ## Conclusie 11/03
 er waren heel weinig teams om een goede conclusie te trekken. onze conclusie is dat de projectsboard nog steeds niet helemaal goed zijn maar beginnen wel meer op elkaar te lijken. we hebben onze presentatie sheet alsnog vandaag gedeeld in teams zodat naamgeving van labels, colummen en algemene onderwerpen duidelijk zijn voor elk team.
+
+## Conclusie 12/03
+geen conclusie weinig mensen aanwezig 3 teams in totaal. er komen veranderingen in de agency andere teams en ander schema
+
