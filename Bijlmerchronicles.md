@@ -187,4 +187,15 @@ Te doen: login registratie designen en daarna coderen
 
 Problemen / vragen: Geen
 
+## Standup 12/03
+
+### Alun
+
+Gedaan: gister was ik ziek, ik heb login en aanmelden gemaakt en pullrequest gemaakt 
+
+Te doen: veder werken admin
+
+Problemen / vragen: geen
+
+
 
