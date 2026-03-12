@@ -151,7 +151,7 @@ projectboard ziet er goed uit alle labels zijn er alleen pokerplanning staat bij
 
 **Vragen / problemen:** geen acces tot wordpress, miss haal ik mijn requirments niet voor mijn opleiding op deze manier
 
-## Standup 11/03
+## Standup 12/03
 
 projectboard verbeteren volgende sprint
 
