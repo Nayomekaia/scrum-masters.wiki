@@ -150,3 +150,23 @@ projectboard ziet er goed uit alle labels zijn er alleen pokerplanning staat bij
 **Te doen:** css doen voor de teampagina klant wil niet met dircetus werken met wordpress en daarom ga ik met de frontend aan de slag vandaag 
 
 **Vragen / problemen:** geen acces tot wordpress, miss haal ik mijn requirments niet voor mijn opleiding op deze manier
+
+## Standup 11/03
+
+projectboard verbeteren volgende sprint
+
+### Iris
+
+**Gedaan:** gister gewerkt aan de bug pages are hard to use.. alles gereworked en ziet de website er strakker uit, carrasoul feedback vragen
+
+**Te doen:** vandaag werken aan detailpagina 
+
+**Vragen / problemen:** geen alleen wachten op feedback opdrachtgever
+
+### Melisa
+
+**Gedaan:** minder dan ik ha gehoopt begin gemaakt teampagina
+
+**Te doen:** vandaag veder werken en uitzoeken wat mijn bewijslast gaat zijn 
+
+**Vragen / problemen:** hoe kan ik mijn punten uit dit project halen vandaag aan jordy, geen toegang tot wordpress dus placeholder gebruikt 
