@@ -138,3 +138,22 @@ projectboard ziet er goed uit, geen colomn voor userstory maar in een label, use
 **Te doen:** Pull req van Yamen beoordelen.
 
 **Problemen/vragen:** API key nodig van klant, nog geen antwoord gekregen. Hoe maak je een sprint-planning.
+
+## Standup 13/03
+
+### Yamen
+
+**Gedaan:** groep pagina af css en html nog niet dynamische ik he bug gefixed zoals navbar, review op pullrequest
+
+**Te doen:** veder met pullrequest en voorbereiden sprintreview
+
+**Problemen/vragen:** geen
+
+
+### Chrezan
+
+**Gedaan:** issues afgemaakt voor deze sprint afgemaakt dus bvb loading function en ik ga testen dus issues ingeschoten
+
+**Te doen:** en ga veder met testen we gaan vandaag sprint review doen
+
+**Problemen/vragen:** geen 
