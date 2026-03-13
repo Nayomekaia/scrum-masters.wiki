@@ -55,5 +55,5 @@ er waren heel weinig teams om een goede conclusie te trekken. onze conclusie is 
 geen conclusie weinig mensen aanwezig 3 teams in totaal. er komen veranderingen in de agency andere teams en ander schema
 
 ## Conclusie 13/03
-geen conclusie weinig mensen aanwezig 2 teams in totaal. er komen veranderingen in de agency andere teams en ander schema
+geen conclusie weinig mensen aanwezig 3 teams in totaal. er komen veranderingen in de agency andere teams en ander schema
 
