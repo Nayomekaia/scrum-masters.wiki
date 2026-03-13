@@ -180,3 +180,16 @@ ziek
 **Te doen**: Vandaag verder aan onderzoek
 
 **Vragen/problemen**: Geen
+
+## Standup 13/03 
+
+### Ravi
+*
+
+### Alia
+
+**Gedaan**: gewerkt aan de formulier dus ben aan het onderzoeken over libary dus meer onderzoeken erover en dan implementeren
+
+**Te doen**: verder met de libary en formulier 
+
+**Vragen/problemen**: geen
