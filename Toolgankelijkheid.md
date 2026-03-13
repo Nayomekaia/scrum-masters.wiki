@@ -346,6 +346,29 @@ projectboard epic colomn toevoegen en no status colunm weghalen, label uren voor
 
 **Problemen/vragen**: geen problemen alleen performance audit en dit gaan we 13:00 bespreken 
 
+## Standup 13/03
+
+
+### Rick
+
+**Gedaan**: sprint review gehad 
+
+**Te doen**: vind ik lastig ga maandag naar een ander project 
+
+**Problemen/vragen**: weet niet zo goed wat ik moet doen
+
+### Maxime
+
+**Gedaan**: project fixen huidige problemen webiste hebben geen titels en het is heel erg rommilig dus data process ophalen helemaal opnieuw en anders
+
+**Te doen**: project opknappen voor mbo die komt volgende week 
+
+**Problemen/vragen**: geen 
+
+### Miel
+
+*
+
 
 
 
