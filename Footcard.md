@@ -1,4 +1,4 @@
-_Team: Yamen, Chrezan & ilyas_
+_Team: Yamen, Chrezan, ilyas, endrycio_
 
 https://github.com/orgs/fdnd-agency/projects/84
 
@@ -157,3 +157,41 @@ projectboard ziet er goed uit, geen colomn voor userstory maar in een label, use
 **Te doen:** en ga veder met testen we gaan vandaag sprint review doen
 
 **Problemen/vragen:** geen 
+
+
+## Standup 18/03
+
+### Yamen
+
+**Gedaan:** retrospect gemaakt voor afgelopen sprint, datamodel gemaakt, issue sprintreview gemaakt en feedback op pullrewuest gewerkt
+
+**Te doen:** taken verdeling maken en poker planning maken, issues toevoegen werken aan profile pagina
+
+**Problemen/vragen:** geen
+
+
+### Chrezan
+
+**Gedaan:** nieuwe issues geschreven en getest voor login systeem en een pullrequest gemaakt voor de test, en kijken naar de planning 
+
+**Te doen:** taakverdeling maken en veder werken aan de sprintplanning
+
+**Problemen/vragen:** geen 
+
+
+### ilyas
+
+**Gedaan:** pr gereviewed , hele project op mijn pc gezet meer weten over het projects dus inlezen, kijken wat ik kan doen deze sprint
+
+**Te doen:** issues maken in github voor mijn taken en dan beginnen met issues opakken
+
+**Problemen/vragen:** geen 
+
+
+### endrycio
+
+**Gedaan:** ideeen bedacht wat ik zou kunnen doen binnen mijn expertise gister gesprek joost maar ging niet door
+
+**Te doen:** vandaag te begrijpen wat andere doen zodat ik vrijdag weet wat ik precies kan bijdragen aan het team
+
+**Problemen/vragen:** gesprek met joost en eigen docent om te weten wat mijn scoop is. nu vrijdag 
