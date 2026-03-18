@@ -1,4 +1,4 @@
-_Team: Alex & Wesley_
+_Team: Alex, Wesley en keano
 
 ## Standup 04/02
 
@@ -225,7 +225,7 @@ Project-board ziet er goed uit, goed op de planning.
 
 **problemen / vragen:** Geen blokkades. 
 
-## Standup 20/04
+## Standup 20/03
 
 
 ### Wesley
@@ -242,5 +242,35 @@ Project-board ziet er goed uit, goed op de planning.
 **Gedaan:** documenten pagina gewerkt heb ik uitgewerkt, vandaag oplossingen zoals loading etc 
 
 **Te doen:** en nu nog meer verder werken documenten pagina
+
+**problemen / vragen:** geen
+
+
+## Standup 18/03
+
+
+### Wesley
+
+**Gedaan:** issue 282 daaraan gewerkt ik moet alleen nog testen en moet nog een sub issue voor komen
+
+**Te doen:** testen voor issue 282 en kijken naar subissue en wat de prioriteit is 
+
+**problemen / vragen:** onderzoek doen naar ..
+
+
+### Alex
+
+**Gedaan:** gewerkt aan de routes voor de admin niet heel ver gekomen
+
+**Te doen:**  veder werken aan dituitwerken en ook nog testen uitschijven, onderzoeken of bepaalde subissues prioriteit hebben 
+
+**problemen / vragen:** geen
+
+
+### keano
+
+**Gedaan:**  sveletekit leren dus hopelijk vanaf volgende sprint issues oppakken
+
+**Te doen:**  vandaag veder met sveltekit leren
 
 **problemen / vragen:** geen
