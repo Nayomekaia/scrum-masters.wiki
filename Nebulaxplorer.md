@@ -169,4 +169,24 @@ projectboard verbeteren volgende sprint
 
 **Te doen:** vandaag veder werken en uitzoeken wat mijn bewijslast gaat zijn 
 
-**Vragen / problemen:** hoe kan ik mijn punten uit dit project halen vandaag aan jordy, geen toegang tot wordpress dus placeholder gebruikt 
+**Vragen / problemen:** hoe kan ik mijn punten uit dit project halen vandaag aan jordy, geen toegang tot wordpress dus placeholder gebruikt
+
+## Standup 18/03
+
+
+### Iris
+
+**Gedaan:** tekst toegevoegd aan de homepagina, issue opgepakt 
+
+**Te doen:** vder linkje die ik heb gemaakt mooier te maken en besluiten welke issue ik veder ga oppakken
+
+**Vragen / problemen:** geen
+
+
+### Melisa
+
+**Gedaan:** deadline gewerkt voor mijn eigen opleiding dus vooral documenteren
+
+**Te doen:** werken aan css footer refactor als ik vast loop om hulp vragen aan iris en docenten
+
+**Vragen / problemen:**  ik voel me niet echt goed al een tijdje 
