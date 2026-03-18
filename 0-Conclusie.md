@@ -58,6 +58,6 @@ geen conclusie weinig mensen aanwezig 3 teams in totaal. er komen veranderingen 
 geen conclusie weinig mensen aanwezig 3 teams in totaal. er komen veranderingen in de agency andere teams en ander schema
 
 
-## Conclusie 13/03
+## Conclusie 18/03
 mbo studenten zijn op gang om fdnd standaarden te leren zoals sveltekit, projectboard en workflow. alle teams zijn gehuselt en daardoor bezig met elkaar inwerken en weer up to speed te komen.
 
