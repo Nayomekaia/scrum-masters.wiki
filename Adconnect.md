@@ -255,7 +255,7 @@ Project-board ziet er goed uit, goed op de planning.
 
 **Te doen:** testen voor issue 282 en kijken naar subissue en wat de prioriteit is 
 
-**problemen / vragen:** onderzoek doen naar ..
+**problemen / vragen:** onderzoek doen naar probleem over issue 282 en deze oplossen 
 
 
 ### Alex
