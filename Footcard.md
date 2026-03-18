@@ -1,4 +1,4 @@
-_Team: Yamen & Chrezan_
+_Team: Yamen, Chrezan & ilyas_
 
 https://github.com/orgs/fdnd-agency/projects/84
 
