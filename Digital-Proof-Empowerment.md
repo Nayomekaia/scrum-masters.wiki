@@ -193,3 +193,16 @@ ziek
 **Te doen**: verder met de libary en formulier 
 
 **Vragen/problemen**: geen
+
+## Standup 13/03 
+
+### Ravi
+*
+
+### Alia
+
+**Gedaan**: debuggen van formulier issue 
+
+**Te doen**: veder werken aan formulier issues 
+
+**Vragen/problemen**: door oude componenten zorgen voor buggs die opgelost moeten worden 
