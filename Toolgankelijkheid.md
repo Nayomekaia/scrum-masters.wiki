@@ -1,4 +1,4 @@
-_Team: Rick, Miel & Maksim_
+_Team: Miel & Maksim_
 
 [project-board](https://github.com/orgs/fdnd-agency/projects/8)
 
