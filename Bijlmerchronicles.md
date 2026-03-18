@@ -1,4 +1,4 @@
-_Team: Anouk & Alun_
+_Team: rick & Alun_
 
 [project-board](https://github.com/orgs/fdnd-agency/projects/83/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C224127213%2C224127215%2C%22Linked+pull+requests%22%2C%22Labels%22%2C%22Sub-issues+progress%22%2C224127217%2C224127218%2C%22Type%22%2C%22Status%22%5D)
 
@@ -196,6 +196,31 @@ Gedaan: gister was ik ziek, ik heb login en aanmelden gemaakt en pullrequest gem
 Te doen: veder werken admin
 
 Problemen / vragen: geen
+
+## Standup 18/03
+
+### rick
+
+Gedaan: eigenproject wordpress gedaan en zometeen met cyd zitten
+
+Te doen: sprint planning maken
+
+Problemen / vragen: Geen
+
+### Alun
+
+Gedaan: gister was ik ziek
+
+Te doen: veder werken admin
+
+Problemen / vragen: geen
+
+### tallant student
+
+Gedaan: documentatie sveltekit
+Te doen: door de userstories doorlezen en veder met documentatie 
+Problemen / vragen: geen
+
 
 
 
