@@ -369,6 +369,31 @@ projectboard epic colomn toevoegen en no status colunm weghalen, label uren voor
 
 *
 
+## Standup 18/03
+
+
+### Maxime
+
+**Gedaan**: nieuwe issues gemaakt, planning gemaakt en gepokerplanned samen met miel
+
+**Te doen**: afwachten op joost junior te begeleiden project en buggs fixen 
+
+**Problemen/vragen**: afwachten op joost gesprek
+
+
+### Miel
+
+**Gedaan**: gister sprintplanning gedaan, pokerplanning gemaakt en taken verdeeld
+
+**Te doen**: gesprek met joost over soft launch en verder werken aan asigned issue
+
+**Problemen/vragen**: verwachtingen van de soft launch
+
+
+
+
+
+
 
 
 
