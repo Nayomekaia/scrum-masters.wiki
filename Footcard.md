@@ -195,3 +195,36 @@ projectboard ziet er goed uit, geen colomn voor userstory maar in een label, use
 **Te doen:** vandaag te begrijpen wat andere doen zodat ik vrijdag weet wat ik precies kan bijdragen aan het team
 
 **Problemen/vragen:** gesprek met joost en eigen docent om te weten wat mijn scoop is. nu vrijdag 
+
+## Standup 18/03
+
+### Yamen
+
+**Gedaan:** we hebben taken verdeling gemaakt en hebben pokerplanned, geen sprintplanning nog niet duidelijk genoeg wat iedereen kan doen en daarom geen sprint planning we hebben todo en dan kan iemand klaar met issue oppakken dan andere issues opakken , ik heb feedback gevraagd en ben verder gegaan met mijn issue 
+
+**Te doen:** werken aan edit button en andere issues en pullrequest maken
+
+**Problemen/vragen:** sprintplanning maken voor deze sprint omdat niet duidelijk is 
+
+
+### Chrezan
+
+**Gedaan:** pokerplanning, taken verdeling heb feedback gegeven op yamen en heb new issue gemaakt voor database issue 
+
+**Te doen:** vandaag ga ik werken aan database issue ook mijn eigen opdracht van school waar ik aan moet werken 
+
+**Problemen/vragen:** geen 
+
+
+### ilyas
+
+**Gedaan:** filter issue opgepakt ik was bezig met het customize filter heb les van sanne gehad over css en bezig issues schijven en inlezen
+
+**Te doen:** filter afmaken en een pr maken en werken aan oude comments en ik ga andere issue oppakken inlezen over login part
+
+**Problemen/vragen:** wat is het beste manier voor filter url of state 
+
+
+### endrycio
+
+*
