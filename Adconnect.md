@@ -274,3 +274,15 @@ Project-board ziet er goed uit, goed op de planning.
 **Te doen:**  vandaag veder met sveltekit leren
 
 **problemen / vragen:** geen
+
+
+## Standup 19/03
+
+
+### alex
+
+**Gedaan:**  bezig met routes voor de draft previews gereed is 
+
+**Te doen:** knopjes voor preview erbij komen admin portaal en moet keuzes maken over issues drafts wat er nodig is dit gaan we met de opdrachtgevers vandaag mail sturen om dat te verduidelijken
+
+**problemen / vragen:** geen duidelijkheid is wat nodig is voor drafts
