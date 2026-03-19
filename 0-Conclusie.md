@@ -61,3 +61,6 @@ geen conclusie weinig mensen aanwezig 3 teams in totaal. er komen veranderingen 
 ## Conclusie 18/03
 mbo studenten zijn op gang om fdnd standaarden te leren zoals sveltekit, projectboard en workflow. alle teams zijn gehuselt en daardoor bezig met elkaar inwerken en weer up to speed te komen.
 
+## Conclusie 19/03
+we hebben gister besproken dat donderdagen thuiswerk dagen zijn en dus de stand ups online moeten doen hierin merken we dat donderdag bijna alle teams zelf hun stand ups doen. we moeten meer grip krijgen op online stand ups en veel teams hadden moeite met sprintplanning doordat volgende week die heacoton is en niet weten hoeveel tijd dat vergt en geen duidelijkheid is of hun project dan stilstaat 
+
