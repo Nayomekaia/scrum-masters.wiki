@@ -378,7 +378,7 @@ projectboard epic colomn toevoegen en no status colunm weghalen, label uren voor
 
 **Te doen**: afwachten op joost junior te begeleiden project en buggs fixen 
 
-**Problemen/vragen**: afwachten op joost gesprek
+**Problemen/vragen**: afwacverwachtingen van de soft launchhten op joost gesprek
 
 
 ### Miel
@@ -388,6 +388,28 @@ projectboard epic colomn toevoegen en no status colunm weghalen, label uren voor
 **Te doen**: gesprek met joost over soft launch en verder werken aan asigned issue
 
 **Problemen/vragen**: verwachtingen van de soft launch
+
+## Standup 19/03
+
+
+### Maxime
+
+**Gedaan**: expirimenteren om data te laden in de applicatie zo min mogelijk database applicaties laten werken
+
+**Te doen**: refactor afronden van toolgankelijk
+
+**Problemen/vragen**: geen
+
+
+### Miel
+
+**Gedaan**: bezig met header gister meeting gehad daar kwam uit niet nieuwe features toevoegen 
+
+**Te doen**: veder met header en sprintplanning
+
+**Problemen/vragen**: geen
+
+
 
 
 
