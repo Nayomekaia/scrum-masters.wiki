@@ -206,3 +206,20 @@ ziek
 **Te doen**: veder werken aan formulier issues 
 
 **Vragen/problemen**: door oude componenten zorgen voor buggs die opgelost moeten worden 
+
+## Standup 19/03 
+
+### Ravi
+**Gedaan**: ik was ziek ik heb formulier gewerkt voor de post en heb dark mode gemaakt 
+
+**Te doen**: vandaag ga ik de rappe test doen
+
+**Vragen/problemen**: geen
+
+### Alia
+
+**Gedaan**: gister was ik aan het werken aan documentatie en debuggen en 
+
+**Te doen**: vandaag ga ik pullrequest afmaken en issue user interface oppakken
+
+**Vragen/problemen**: geen
