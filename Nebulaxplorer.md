@@ -190,3 +190,19 @@ projectboard verbeteren volgende sprint
 **Te doen:** werken aan css footer refactor als ik vast loop om hulp vragen aan iris en docenten
 
 **Vragen / problemen:**  ik voel me niet echt goed al een tijdje 
+
+## Standup 19/03
+
+
+### Iris
+
+**Gedaan:** aan footer gewerkt, fetch toegevoegd aan hompagina, niet bestaande linkjes toegevoegd aan pagina.
+
+**Te doen:** news detail pagina werken zoals design implementeren en fetches toevoegen. en daarna ander issue opakken
+
+**Vragen / problemen:** geen
+
+
+### Melisa
+
+*
