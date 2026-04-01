@@ -286,3 +286,24 @@ Project-board ziet er goed uit, goed op de planning.
 **Te doen:** knopjes voor preview erbij komen admin portaal en moet keuzes maken over issues drafts wat er nodig is dit gaan we met de opdrachtgevers vandaag mail sturen om dat te verduidelijken
 
 **problemen / vragen:** geen duidelijkheid is wat nodig is voor drafts
+
+
+## Standup 04/01
+
+
+### alex
+
+**Gedaan:** Issues opstellen voor nominaties en samenwerkingen pagina's. 
+
+**Te doen:** Onderzoek naar een goed alternatief voor video's laten zien omdat de klant onafhankelijk van een big-tech willen zijn. 
+
+**problemen / vragen:** geen
+
+
+### Keano
+
+**Gedaan:** Eigen opleiding
+
+**Te doen:** Eerste issue oppakken na overleg met team
+
+**problemen / vragen:** geen
