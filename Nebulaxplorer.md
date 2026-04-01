@@ -206,3 +206,23 @@ projectboard verbeteren volgende sprint
 ### Melisa
 
 *
+
+## Standup 01/04
+
+
+### Iris
+
+**Gedaan:** Meegholpen met de laatste loodjes van de eerstejaars, error pagina gemaakt, fetch gemaakt voor assignment detail pagina/ 
+
+**Te doen:** Styling van de signement detail pagina werken, presentatie voorbereiden. EVentueel team detail pagina aam verder
+
+**Vragen / problemen:** Geen, gaat allemaal vrij soepel
+
+
+### Melisa
+
+**Gedaan:** Product vergelijking (bewijslast) 
+
+**Te doen:** Verder aan teampagina en hackathon presentatie voorbereiden. Verder aan bewijslast.
+
+**Vragen / problemen:** Niet zeker of dit allemaal lukt binnen 1 dag.
