@@ -223,3 +223,28 @@ ziek
 **Te doen**: vandaag ga ik pullrequest afmaken en issue user interface oppakken
 
 **Vragen/problemen**: geen
+
+
+## Standup 04/01 
+
+### Ravi
+
+**Gedaan**: Presentatie voorbereiden, demo gemaakt en info in de website gezet
+
+**Te doen**: Voorbereiden presentatie en verder aan issue gewerkt van post form
+
+**Vragen/problemen**: geen
+
+
+### Alia
+
+Ziek
+
+
+### Leon
+
+**Gedaan**: Help others page, wachten op design opdrachtgever
+
+**Te doen**: Kijken wat ik kan doen voor de presentatie
+
+**Vragen/problemen**: Wachten op design van opdrachtgever
