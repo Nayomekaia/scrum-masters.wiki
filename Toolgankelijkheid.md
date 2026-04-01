@@ -412,8 +412,34 @@ projectboard epic colomn toevoegen en no status colunm weghalen, label uren voor
 
 
 
+## Standup 01/04
 
 
+### Maxime
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Problemen/vragen**: 
+
+
+### Miel
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Problemen/vragen**: 
+
+
+### Joost
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Problemen/vragen**: 
 
 
 
