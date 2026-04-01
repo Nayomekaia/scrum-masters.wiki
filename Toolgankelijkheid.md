@@ -417,29 +417,29 @@ projectboard epic colomn toevoegen en no status colunm weghalen, label uren voor
 
 ### Maxime
 
-**Gedaan**: 
+**Gedaan**: Tool gedeelte van Toolgankelijk werkend gekregen met Directus. 
 
-**Te doen**: 
+**Te doen**: Vandaag voorbereiden op Hackathon en verder aan het debuggen van 
 
-**Problemen/vragen**: 
+**Problemen/vragen**: Geen
 
 
 ### Miel
 
-**Gedaan**: 
+**Gedaan**: Pull req gemaakt met comonent, naar de 
 
-**Te doen**: 
+**Te doen**: Header refactoren en hopelijk klaar mee zijn. Blur learnings. 
 
-**Problemen/vragen**: 
+**Problemen/vragen**: Geen
 
 
 ### Joost
 
-**Gedaan**: 
+**Gedaan**: Design overal afgemaakt en pull req gemaakt. Pull req van sub-header gemaakt. 
 
-**Te doen**: 
+**Te doen**: Presentatie voorbereiden voor vanmiddag. 
 
-**Problemen/vragen**: 
+**Problemen/vragen**: Geen
 
 
 
