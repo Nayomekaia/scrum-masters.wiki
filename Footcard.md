@@ -228,3 +228,38 @@ projectboard ziet er goed uit, geen colomn voor userstory maar in een label, use
 ### endrycio
 
 *
+
+
+
+## Standup 01/04
+
+### Yamen
+
+**Gedaan:** pull request gecheckt en gemaakt, figma design, profielpagina profiel editen
+
+**Te doen:** Gata door aan profielpagina om profiel te editen
+
+**Problemen/vragen:** Geen
+
+
+### Chrezan
+
+**Gedaan:** Gewerkt aan, login systeem op de login pagina omdat dit via een ander systeem moet. 
+
+**Te doen:** Hier wordt vandaag een pull req maken en voorbereiden voor de hackathon. Daarna beginnen met een nieuw pagina.
+
+**Problemen/vragen:** 
+
+
+### ilyas
+
+Ziek
+
+
+### endrycio
+
+**Gedaan:** Herkansing 
+
+**Te doen:** Scoping en doelstelling voor eigen project
+
+**Problemen/vragen:** Login pagina werkt niet waardoor ik niet kan testen en nog niet gelukt om in Directus te komen.
