@@ -215,12 +215,33 @@ Te doen: veder werken admin
 
 Problemen / vragen: geen
 
-### tallant student
+### Johan
 
 Gedaan: documentatie sveltekit
 Te doen: door de userstories doorlezen en veder met documentatie 
 Problemen / vragen: geen
 
+
+## Standup 01/04
+
+### Rick
+- ziek
+
+### Alun
+
+Gedaan: Testen geschreven
+
+Te doen: Testen schrijven 
+
+Problemen / vragen: Kan niet zijn werk onderbouwen
+
+### Johan
+
+Gedaan: Examen
+
+Te doen: Lemma wiki pagina refactoren
+
+Problemen / vragen: Geen
 
 
 
