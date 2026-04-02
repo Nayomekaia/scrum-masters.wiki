@@ -307,3 +307,25 @@ Project-board ziet er goed uit, goed op de planning.
 **Te doen:** Eerste issue oppakken na overleg met team
 
 **problemen / vragen:** geen
+
+
+
+## Standup 04/02
+
+
+### Alex
+
+**Gedaan:** Sprint planning, issues verder uitschrijven en geordend, gekeken wat Kyano kan doen.
+
+**Te doen:** Verder aan video.
+
+**problemen / vragen:** Geen obstakels
+
+
+### Wesley
+
+**Gedaan:** Keken naar merge van Alex, sprint planning
+
+**Te doen:** Features en user stories opgepakt voor nieuws articelen en bijna klaar. Probere andere formulieren maken (nog geen wweeet van welke)
+
+**problemen / vragen:** Geen obstakels
