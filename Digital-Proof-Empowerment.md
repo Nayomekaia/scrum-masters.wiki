@@ -248,3 +248,15 @@ Ziek
 **Te doen**: Kijken wat ik kan doen voor de presentatie
 
 **Vragen/problemen**: Wachten op design van opdrachtgever
+
+
+
+## Standup 04/02
+
+### Ravi
+
+**Gedaan**: Bezig met presentatie voorbereiden en gewerkt aan issue die gepland was voor vandaag. Gewerkt aan design.
+
+**Te doen**: Verder met issue die gepland was voor vandaag.
+
+**Vragen/problemen**: Nee
