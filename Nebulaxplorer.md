@@ -226,3 +226,20 @@ projectboard verbeteren volgende sprint
 **Te doen:** Verder aan teampagina en hackathon presentatie voorbereiden. Verder aan bewijslast.
 
 **Vragen / problemen:** Niet zeker of dit allemaal lukt binnen 1 dag.
+
+
+## Standup 02/04
+
+
+### Iris
+
+**Gedaan:** Assignement detail page gesteld, gepresenteerd van de Hackathon
+
+**Te doen:** Klein bugje fixen op de detail page. Team detail pagina makne./ Hamburgermenu herschrijven.
+
+**Vragen / problemen:** Nee
+
+
+### Melisa
+
+Niet opgenomen
