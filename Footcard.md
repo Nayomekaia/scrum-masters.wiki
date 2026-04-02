@@ -256,10 +256,45 @@ projectboard ziet er goed uit, geen colomn voor userstory maar in een label, use
 Ziek
 
 
-### endrycio
+### Endrycio
 
 **Gedaan:** Herkansing 
 
 **Te doen:** Scoping en doelstelling voor eigen project
 
 **Problemen/vragen:** Login pagina werkt niet waardoor ik niet kan testen en nog niet gelukt om in Directus te komen.
+
+
+
+## Standup 01/04
+
+### Yamen
+
+**Gedaan:** Pull req van Ilias en Razan feedbakc op gegeven, proefielpagina afgemaakt en een pull req voor gemaakt. Feedback gevraagd op group-page. Presentatie van Hackathon en Retrospect.
+
+**Te doen:** Vandaag verder aan group-card page.
+
+**Problemen/vragen:** 
+
+
+### Chrezan
+
+Aanwezig op eigen opleiding
+
+
+### Ilyas
+
+**Gedaan:** PR, deshboard personalised for each user. Tried to read the code to understand. Sprint review.
+
+**Te doen:** Going to find some inspiration of the design. Retrospective doornemen en pull requests behandelen van teamgenoten. 
+
+**Problemen/vragen:** Geen vaste werkplek. 
+
+
+### Endrycio
+
+**Gedaan:** Scoping of the project. 
+
+**Te doen:** Research for my point of view about the website. Figuring out what I can do so will experiment by clicking around. First have to work on he's own project for he's exam.
+
+**Problemen/vragen:** No problems nor questions
