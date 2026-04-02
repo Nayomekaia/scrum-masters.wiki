@@ -244,4 +244,18 @@ Te doen: Lemma wiki pagina refactoren
 Problemen / vragen: Geen
 
 
+## Standup 02/04
+
+### Rick
+*
+
+### Alun
+
+*
+
+### Johan
+
+*
+
+
 
