@@ -442,6 +442,8 @@ projectboard epic colomn toevoegen en no status colunm weghalen, label uren voor
 **Problemen/vragen**: Geen
 
 
+## Standup 02/04
 
+Team neemt niet op..
 
 
