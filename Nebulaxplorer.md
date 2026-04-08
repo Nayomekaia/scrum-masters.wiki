@@ -243,3 +243,16 @@ projectboard verbeteren volgende sprint
 ### Melisa
 
 Niet opgenomen
+
+
+## Standup 02/08
+
+
+### Iris
+
+Niet aanwezig
+
+
+### Melisa
+
+Niet aanwezig
