@@ -260,3 +260,22 @@ Ziek
 **Te doen**: Verder met issue die gepland was voor vandaag.
 
 **Vragen/problemen**: Nee
+
+
+
+## Standup 04/08
+
+### Ravi
+
+Niet aanwezig
+
+
+### Alia
+
+Niet aanwezig
+
+
+### Leon
+
+Niet aanwezig
+
