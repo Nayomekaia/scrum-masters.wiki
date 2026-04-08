@@ -258,4 +258,30 @@ Problemen / vragen: Geen
 *
 
 
+## Standup 08/04
 
+### Rick
+
+**Gedaan:** Over ons sectie voor eigen project en contact formulier gemaakt
+
+**Te doen:** Detail pagina maken voor personen pagina
+
+**problemen / vragen:** Nee
+
+
+### Alun
+
+**Gedaan:** Testen geschreven over pagina's.
+
+**Te doen:** Preview van de admin maken.
+
+**problemen / vragen:** Geen obstakels
+
+
+### Johan
+
+**Gedaan:** 
+
+**Te doen:** 
+
+**problemen / vragen:** 
