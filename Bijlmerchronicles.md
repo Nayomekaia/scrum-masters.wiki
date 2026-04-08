@@ -258,7 +258,7 @@ Problemen / vragen: Geen
 *
 
 
-## Standup 08/04
+## Standup 04/08
 
 ### Rick
 
