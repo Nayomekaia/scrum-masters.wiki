@@ -280,8 +280,8 @@ Problemen / vragen: Geen
 
 ### Johan
 
-**Gedaan:** 
+**Gedaan:** Via directus via tekstblokken inladen met Keano
 
-**Te doen:** 
+**Te doen:** Vandaag verder aan directus via tekstblokken invullen
 
-**problemen / vragen:** 
+**problemen / vragen:** Nee
