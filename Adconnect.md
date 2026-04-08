@@ -331,7 +331,7 @@ Project-board ziet er goed uit, goed op de planning.
 **problemen / vragen:** Geen obstakels
 
 
-## Standup 08/02
+## Standup 04/08
 
 
 ### Keano
