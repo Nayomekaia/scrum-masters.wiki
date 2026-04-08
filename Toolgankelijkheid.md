@@ -447,3 +447,33 @@ projectboard epic colomn toevoegen en no status colunm weghalen, label uren voor
 Team neemt niet op..
 
 
+
+## Standup 01/08
+
+
+### Maksim
+
+**Gedaan**: Asesment gehad, pull request gemaakt voor mijn refactor project.
+
+**Te doen**: Voorbereiden op sprint review
+
+**Problemen/vragen**: Nee
+
+
+### Miel
+
+**Gedaan**: Drop down aan gewerkt, niet veel aan kunnen doen.
+
+**Te doen**: Sprint review voorbereiden
+
+**Problemen/vragen**: Nee
+
+
+### Joost
+
+**Gedaan**: Gewerkt aan feedback op pull request.
+
+**Te doen**: Verder aan andere pull request en feedback verderwerken.
+
+**Problemen/vragen**: Nee
+
