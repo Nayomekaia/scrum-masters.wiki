@@ -329,3 +329,24 @@ Project-board ziet er goed uit, goed op de planning.
 **Te doen:** Features en user stories opgepakt voor nieuws articelen en bijna klaar. Probere andere formulieren maken (nog geen wweeet van welke)
 
 **problemen / vragen:** Geen obstakels
+
+
+## Standup 08/02
+
+
+### Keano
+
+**Gedaan:** Via directus via tekstblokken inladen. 
+
+**Te doen:** Vandaag verder aan directus via tekstblokken invullen
+
+**problemen / vragen:** Nee
+
+
+### Wesley
+
+**Gedaan:** 3 extra formulieren gemaakt in de admin portaal. Merge requests gedaan voor Alex
+
+**Te doen:** Aan het werk met 3 andere formulieren waaronder events. Vandaag is ook de sprint review.
+
+**problemen / vragen:** Merge requests moeten gemerged worden, staan al een week lang open. 
