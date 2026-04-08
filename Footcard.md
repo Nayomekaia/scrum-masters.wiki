@@ -298,3 +298,37 @@ Aanwezig op eigen opleiding
 **Te doen:** Research for my point of view about the website. Figuring out what I can do so will experiment by clicking around. First have to work on he's own project for he's exam.
 
 **Problemen/vragen:** No problems nor questions
+
+
+## Standup 01/08
+
+### Yamen
+
+Niet aanwezig
+
+
+### Ilyas
+
+**Gedaan:** Feature gemaakt van persoonlijk dashboard, reviewed PR's of teammates
+
+**Te doen:** User story for function remove on a button in group page, makesub-issues for that. Review other PR's
+
+**Problemen/vragen:** No problems
+
+
+### Endrycio
+
+**Gedaan:** Fisinshed document about scope and purpose of the research. Wanted a call with Joost to fill in documents.
+
+**Te doen:** Try again to reach Joost for he's documents. Will start on teh Metodolegy (vergelijkbaar met conventions).  
+
+**Problemen/vragen:** Joost bereiken
+
+
+### Chrezan
+
+**Gedaan:** Group page, new issue, dynamic data. Finished and made pull request.
+
+**Te doen:** Prepare for assesment on friday.
+
+**Problemen/vragen:** Nee
