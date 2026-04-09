@@ -350,3 +350,26 @@ Project-board ziet er goed uit, goed op de planning.
 **Te doen:** Aan het werk met 3 andere formulieren waaronder events. Vandaag is ook de sprint review.
 
 **problemen / vragen:** Merge requests moeten gemerged worden, staan al een week lang open. 
+
+
+## Standup 09/04
+
+
+### Keano
+
+**Gedaan:** veder met johan samenwerken feature , bug fixen account maken
+
+**Te doen:** kijken welke issues ik ga opakken zonder directus 
+
+**problemen / vragen:** toegang krijgen directus en account aanmaken 
+
+
+### Alex
+
+**Gedaan:** sprint review gehad en ik heb onderzoek rapport gepresenteerd, 
+
+**Te doen:** sprintplanning, welke issues volgende sprint oppakken en issues uitschijven 
+
+**problemen / vragen:** keano is met iets anders bezig wat effect heeft op het hele project en op dit moment ook afhankelijk van de klant
+
+
