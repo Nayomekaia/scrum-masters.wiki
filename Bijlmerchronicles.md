@@ -258,7 +258,7 @@ Problemen / vragen: Geen
 *
 
 
-## Standup 04/08
+## Standup 04/04
 
 ### Rick
 
@@ -285,3 +285,17 @@ Problemen / vragen: Geen
 **Te doen:** Vandaag verder aan directus via tekstblokken invullen
 
 **problemen / vragen:** Nee
+
+
+## Standup 09/08
+
+### Alun
+
+**Gedaan:** begin gemaakt aan de preview van de lemma 
+
+**Te doen:** veder met deze issue en kijken of alle data goed werk 
+
+**problemen / vragen:** geen
+
+
+
