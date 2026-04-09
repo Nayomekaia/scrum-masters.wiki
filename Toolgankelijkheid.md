@@ -490,6 +490,15 @@ Team neemt niet op..
 **Problemen/vragen**: Nee
 
 
+### Miel
+
+**Gedaan**: maksim heeft me geholpen met bugfixen en heb een pullrequest klaargezet sprint review voorbereid en readme gemaakt vrgane opgesteld
+
+**Te doen**: sprint review presenteren 
+
+**Problemen/vragen**: Nee
+
+
 
 
 
