@@ -64,3 +64,5 @@ mbo studenten zijn op gang om fdnd standaarden te leren zoals sveltekit, project
 ## Conclusie 19/03
 we hebben gister besproken dat donderdagen thuiswerk dagen zijn en dus de stand ups online moeten doen hierin merken we dat donderdag bijna alle teams zelf hun stand ups doen. we moeten meer grip krijgen op online stand ups en veel teams hadden moeite met sprintplanning doordat volgende week die heacoton is en niet weten hoeveel tijd dat vergt en geen duidelijkheid is of hun project dan stilstaat 
 
+## Conclusie 9/04
+we hebben vandaag de online standups gedaan 
