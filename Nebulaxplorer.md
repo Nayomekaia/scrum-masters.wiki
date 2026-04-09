@@ -256,3 +256,8 @@ Niet aanwezig
 ### Melisa
 
 Niet aanwezig
+
+## Standup 01/04
+
+
+
