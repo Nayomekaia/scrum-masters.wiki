@@ -332,3 +332,42 @@ Niet aanwezig
 **Te doen:** Prepare for assesment on friday.
 
 **Problemen/vragen:** Nee
+
+
+## Standup 09/04
+
+### Yamen
+
+
+**Gedaan:** figma design member group page afgemaakt, bugfix en pullrequesten gereviewed
+
+**Te doen:** coderen voor nieuwe function en sprintreview voorbereiden en test afmaken
+
+**Problemen/vragen:** geen
+
+
+### Ilyas
+
+**Gedaan:** userstory gemaakt en bugfix en connected grouppage to directus 
+
+**Te doen:** aan bugs werken en ga usertest profile page doen en ga werken aan ander issue opakken
+
+**Problemen/vragen:** geen
+
+
+### Endrycio
+
+**Gedaan:** school documenten invullen , klaar met conventies en heb documenteerd voor de website en getest
+
+**Te doen:** proof concecpt maken over mijn bevindingen en issue erover schijven en nog andere document invullen en daar heb ik joost voor nodig 
+
+**Problemen/vragen:** Joost bereiken
+
+
+### Chrezan
+
+**Gedaan:** feedback verwerkt pullrequest en gemeregen en nieuwe issues aangemaakt 
+
+**Te doen:** een nieuwe issue opakken, voorbereiden op examen morgen en presentatie voorbreiden
+
+**Problemen/vragen:** Nee
