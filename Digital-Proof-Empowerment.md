@@ -267,15 +267,22 @@ Ziek
 
 ### Ravi
 
-Niet aanwezig
+**Gedaan**: sprint review , designen en mergeconflicten oplossen 
+
+**Te doen**: veder designen en conflicten oplossen
+
+**Vragen/problemen**: geen
+
 
 
 ### Alia
 
-Niet aanwezig
+**Gedaan**: sprint review , designen, userstory afgemaakt
+
+**Te doen**: veder werken aan de userstoy
+
+**Vragen/problemen**: geen
 
 
-### Leon
-
-Niet aanwezig
+ 
 
