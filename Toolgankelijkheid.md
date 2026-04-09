@@ -477,3 +477,20 @@ Team neemt niet op..
 
 **Problemen/vragen**: Nee
 
+
+## Standup 09/04
+
+
+### Maksim
+
+**Gedaan**: ik heb miel geholpen net bugs in zijn code 
+
+**Te doen**: sprint review met de opdrachtgever en ook retropect ophalen 
+
+**Problemen/vragen**: Nee
+
+
+
+
+
+
