@@ -378,27 +378,18 @@ Project-board ziet er goed uit, goed op de planning.
 
 ### Keano
 
-**Gedaan:** 
+**Gedaan:** Verder gekeken naar directus, locaal downloaden krijgt errors, eraf gehaald.
 
-**Te doen:** 
+**Te doen:** Andere manier proberen te vinden binnen directus want geen account en retrospect.
 
-**problemen / vragen:** 
+**problemen / vragen:** Geen account directus.
 
 
 ### Alex
 
-**Gedaan:** 
+**Gedaan:** User stories issue gemaakt en testen geschreven voor oudere issues.
 
-**Te doen:** 
-
-**problemen / vragen:** 
-
-
-### Wesley
-
-**Gedaan:** 
-
-**Te doen:** 
+**Te doen:** Retrospect. 
 
 **problemen / vragen:** 
 
