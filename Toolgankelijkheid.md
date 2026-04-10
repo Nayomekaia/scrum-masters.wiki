@@ -500,6 +500,33 @@ Team neemt niet op..
 
 
 
+## Standup 09/04
 
+
+### Maksim
+
+**Gedaan**: Sprint review gehouden, geexperimenteerd met eigen directus. 
+
+**Te doen**: VErder met experimenten
+
+**Problemen/vragen**: Nee
+
+
+### Miel
+
+**Gedaan**: Sprint review, gedocumenteerd, gewerkt in wiki. 
+
+**Te doen**: Retrospective. voorbereiden assesment. 
+
+**Problemen/vragen**: Nee
+
+
+### Joost
+
+**Gedaan**: Sprint review
+
+**Te doen**: retrospective, voorbereiden examen. 
+
+**Problemen/vragen**: Nee
 
 
