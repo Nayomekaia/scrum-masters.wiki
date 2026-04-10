@@ -298,4 +298,33 @@ Problemen / vragen: Geen
 **problemen / vragen:** geen
 
 
+## Standup 10/08
+
+### Alun
+
+**Gedaan:** Testen geschreven voor Lemma voor ride bysep type
+
+**Te doen:** Testen geschreven voor Lemma voor ride bysep type
+
+**problemen / vragen:** Geen
+
+
+### Rick
+
+**Gedaan:** Detail pagina voor partners afmaken
+
+**Te doen:** Vanmiddag pull request
+
+**problemen / vragen:** Geen
+
+
+### Johan
+
+**Gedaan:** Dynamic page builder in directus
+
+**Te doen:** Verder aan bovenstaande
+
+**problemen / vragen:** Geen
+
+
 
