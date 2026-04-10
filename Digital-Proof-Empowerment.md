@@ -284,5 +284,6 @@ Ziek
 **Vragen/problemen**: geen
 
 
- 
+## Standup 10/04
 
+afwezig
