@@ -286,4 +286,28 @@ Ziek
 
 ## Standup 10/04
 
-afwezig
+### Alia
+
+Afwezig
+
+
+### Leon
+
+**Gedaan**: Help others page afmaken en documentatie
+
+**Te doen**: verder werken voor school en sliderfix maken. 
+
+**Vragen/problemen**: Nee
+
+
+
+## Standup 04/02
+
+### Ravi
+
+**Gedaan**: Design van form en merge conflicts nog niet volledig opgelost. 
+
+**Te doen**: Retrospect en sprint planning
+
+**Vragen/problemen**: Nee
+
