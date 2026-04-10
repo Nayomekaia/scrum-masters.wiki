@@ -371,3 +371,33 @@ Niet aanwezig
 **Te doen:** een nieuwe issue opakken, voorbereiden op examen morgen en presentatie voorbreiden
 
 **Problemen/vragen:** Nee
+
+
+
+## Standup 10/04
+
+### Elias
+
+**Gedaan**: Fixing feature with remove event button, lot of fixing. User test for Yamen's issue. Review other PR's.
+
+**Te doen**: Try to merge PR and meeting with clients to show process.
+
+**Vragen / problemen**: No
+
+
+### Yamen
+
+**Gedaan**: Feedback on PR from Ilias, worked on design and number sections n group page. Flip card member. Get ready for sprint review.
+
+**Te doen**: Will merge today the function of the group page.
+
+**Vragen / problemen**: Disagreement about using 500 or 404 Errors. 
+
+
+### Chrezan
+
+**Gedaan**: Group page card redesign. Busy for my own assesment.
+
+**Te doen**: Assesment, sprint review, retrospect and planning new sprint. 
+
+**Vragen / problemen**: No
