@@ -373,3 +373,32 @@ Project-board ziet er goed uit, goed op de planning.
 **problemen / vragen:** keano is met iets anders bezig wat effect heeft op het hele project en op dit moment ook afhankelijk van de klant
 
 
+## Standup 10/04
+
+
+### Keano
+
+**Gedaan:** 
+
+**Te doen:** 
+
+**problemen / vragen:** 
+
+
+### Alex
+
+**Gedaan:** 
+
+**Te doen:** 
+
+**problemen / vragen:** 
+
+
+### Wesley
+
+**Gedaan:** 
+
+**Te doen:** 
+
+**problemen / vragen:** 
+
