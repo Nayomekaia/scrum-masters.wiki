@@ -530,3 +530,41 @@ Team neemt niet op..
 **Problemen/vragen**: Nee
 
 
+
+
+## Standup 15/04
+
+### Maksim
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
+
+
+### Miel
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**:
+
+
+### Joost
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
+
+
+### Tom
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**:  
