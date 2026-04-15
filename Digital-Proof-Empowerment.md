@@ -311,3 +311,45 @@ Afwezig
 
 **Vragen/problemen**: Nee
 
+
+
+
+## Standup 15/04
+
+### Alia
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
+
+
+### Ravi
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
+
+
+### Leon
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
+
+
+### Hugo
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
+
+
+
