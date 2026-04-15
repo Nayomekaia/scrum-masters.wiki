@@ -328,3 +328,34 @@ Problemen / vragen: Geen
 
 
 
+Standup
+
+### Alun
+
+Te laat
+
+
+### Rick
+
+**Gedaan:** Componenten gemaakt voor opdrachtgever
+
+**Te doen:** Sprint review
+
+**problemen / vragen:** Geen problemen
+
+
+### Johan
+
+Assesment
+
+
+### Mehmet
+
+**Gedaan:** Niet veel gedaan.
+
+**Te doen:** Eerste ochtend met nieuwe groepje, korte uitleg gegeven over de opdracht. Eigen plan van aanpak maken. 
+
+**problemen / vragen:** Nee, geen problemen of vragen.
+
+
+
