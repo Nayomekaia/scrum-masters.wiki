@@ -257,7 +257,42 @@ Niet aanwezig
 
 Niet aanwezig
 
-## Standup 01/04
 
 
 
+## Standup 15/04
+
+### Iris
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
+
+
+### Melissa
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**:
+
+
+### Abeer
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
+
+
+### Donna
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**:  
