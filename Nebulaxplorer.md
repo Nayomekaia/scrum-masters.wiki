@@ -264,35 +264,27 @@ Niet aanwezig
 
 ### Iris
 
-**Gedaan**: 
-
-**Te doen**: 
-
-**Vragen/problemen**: 
+Iris bij converentie
 
 
 ### Melissa
 
-**Gedaan**: 
+**Gedaan**: Gesprek gehad met de opdrachtgever over de site.
 
-**Te doen**: 
+**Te doen**: Feedback omzetten naar issue en implementeren en een taak aan Abeer geven. Code afmaken en aan eigen bewijslast. Abeer inwerken. 
 
-**Vragen/problemen**:
+**Vragen/problemen**: Lastig van Abeer inwerken. 
 
 
 ### Abeer
 
-**Gedaan**: 
+**Gedaan**: Nog niks gedaan
 
-**Te doen**: 
+**Te doen**: Inwerken, het project doornemen. 
 
 **Vragen/problemen**: 
 
 
 ### Donna
 
-**Gedaan**: 
-
-**Te doen**: 
-
-**Vragen/problemen**:  
+Onduidelijkheid bij in de ochtend werken. 
