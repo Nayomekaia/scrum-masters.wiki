@@ -568,3 +568,42 @@ Team neemt niet op..
 **Te doen**: 
 
 **Vragen/problemen**:  
+
+
+
+## Standup 15/04
+
+### Maksim
+
+**Gedaan**: Pull req van Miel gereview. Gereageerd op Miels PR
+
+**Te doen**: Echte PR maken van de refactor van de tool.
+
+**Vragen/problemen**: Nee
+
+
+### Miel
+
+**Gedaan**: Gister een paar bugs opgelost/ Gemerged. 
+
+**Te doen**: Aan de slag met progress bar en componenten aanmaken. 
+
+**Vragen/problemen**: Nieuwe CMD student. Geen idee wat ermee doen. 
+
+
+### Joost
+
+**Gedaan**: Examen gesprek. Merge req gemerged en gereviewed.
+
+**Te doen**: Aan de account pagina verder werken.
+
+**Vragen/problemen**: Nee
+
+
+### Tom
+
+**Gedaan**: Bezig met plan van aanpak. 
+
+**Te doen**: Verder aan plan van aanpak.
+
+**Vragen/problemen**: Buiten plan van aanpak geen idee van wat te doen.   
