@@ -1,4 +1,4 @@
-## Standup 15/04
+_Standup 15/04_
 
 ### Mikiyas
 
@@ -25,3 +25,32 @@
 **Te doen**: 
 
 **Vragen/problemen**: Meer duidelijkheid over CMD
+
+
+_Standup 16/04_
+
+### Mikiyas
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
+
+
+### Sanna
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
+
+
+### Persijn
+
+**Gedaan**: 
+
+**Te doen**: 
+
+**Vragen/problemen**: 
