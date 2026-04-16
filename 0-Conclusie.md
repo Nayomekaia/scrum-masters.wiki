@@ -66,3 +66,7 @@ we hebben gister besproken dat donderdagen thuiswerk dagen zijn en dus de stand 
 
 ## Conclusie 9/04
 we hebben vandaag de online standups gedaan hebben het idee dat niet iedereen dit serieus neemt teams nemen niet op of zijn niet volledig 
+
+
+## Conclusie 16/04
+A few new students still strugle to find what they can do. Ilyas is joining the Scrum-mastership and needs access to editing wiki and we need to add 5 more minutes between the stand-ups. 
